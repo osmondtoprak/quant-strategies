@@ -1,0 +1,107 @@
+{
+  "locked_from": "2024-12-12",
+  "end_exclusive": "2026-12-12",
+  "primary": "sp500",
+  "weights": {
+    "repo65": {
+      "54": 1.0
+    },
+    "sp500": {
+      "35": 0.37280766523701575,
+      "34": 0.320751159684763,
+      "24": 0.30644117507822133
+    }
+  },
+  "tail": 0.1,
+  "signal": "close",
+  "fill": "next close",
+  "fees_and_slippage_bps_per_side": [
+    10,
+    20
+  ],
+  "matched_evaluation": "single target stream, simultaneous standard and doubled charges",
+  "fit": "development only",
+  "neighbors": [
+    0.08,
+    0.09,
+    0.11,
+    0.12
+  ],
+  "vwap": "excluded",
+  "eligibility": "20 consecutive positive-volume bars, no future membership adjustments",
+  "pass_bar": "full monthly t>2, positive locked and doubled net, all neighbors at least half of development Sharpe",
+  "versions": {
+    "python": "3.13.7",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "yfinance": "1.8.0"
+  },
+  "test": {
+    "repo65": {
+      "dev_ledger_max_error": 4.440892098500626e-16,
+      "signal_sha256": "87a6eac9658e9fd1d17030a169d34288b5b12f08568833009faa2e927b1f4e1f",
+      "last_signal": "2024-12-11",
+      "development_columns": 65
+    },
+    "sp500": {
+      "dev_ledger_max_error": 4.440892098500626e-16,
+      "signal_sha256": "4b524f461bffde6aa7ece63cf955ab49ffa7906dfb4945a6e6a7fd86580258c9",
+      "last_signal": "2024-12-11",
+      "development_columns": 498
+    }
+  },
+  "sha256": {
+    ".gitignore": "a7d8bdcefba82a95ebc021d87c629fdea21f13af953bf01e28b7cf8b0eeceb41",
+    "SKILL.md": "e069510ddfe377d6f8051be737e240634d536fd5f1b57fc179d82685d21fae06",
+    "_formulas.py": "2ae246536b4f3e4bc4b743bc4756f6914801ed37d769f527d024db8ae568e6b6",
+    "actions.py": "4b6b42db095301c7294953214dc6b71cc6e6c4cddd77d07d8a28c9c990f68374",
+    "alphas.py": "b4d3eec74b411788c165b338aeea6098213d5da7a2fd1131b304e16f112d98e4",
+    "attacks.csv": "d2940c7501aaa3762acff9f9f830aa832c9bd2f264e3d2ddd6dca634b3f2562d",
+    "audit_parser.py": "b3d369d407e11f7a2a70bf50e0085b3875f8a1a369dddea86effc2883d997483",
+    "blend.py": "78972ec99881cd2e0186b9655c23ea7e65d47e809dd7e6397e9d4e7fba31b313",
+    "book.py": "efd190368e92cc82dae36995930d8dbf40373412e0c4814dd7955e8d4fcea107",
+    "correlations.csv": "c70fd05d90b1c2787cbb3ec01a04736142232e1dc54c139f2e006fa5693615bd",
+    "coverage.py": "4a6034b8783a3dfc90403f59a6d9f4fb06e2ee6e587cdbebe42a07e72f8e1e75",
+    "dev_coverage.csv": "4f70c51f9584aaf13ea7b22a41df73d8fd629bb36b575463e3b63ec93f4ccdb2",
+    "fetch.py": "563e35b4722bc0f2e910f850392a1769a2a5c21f495b756c7af0c21f3baa3614",
+    "formula_audit.csv": "8c41b75acf25350cf999b3e1e26377d7e7b69448f6542ae1bc0bf6ebca24a816",
+    "manual_checks.csv": "13f81fb59431089cfd85cbc97df545ce44cbfe6d4a5f6d0126bebc190705f270",
+    "market.py": "ba6d7e367835d1ab6b50089b48292ebca110c9db8087f43156cfe817a71cc306",
+    "members.csv": "efc4c3fb991e6f0738daf758ead2e37087e7f5d081f1d313701b788b10da0ff0",
+    "original.py": "6006e2333a7d6b5ce57dc09f9263a84aa881f6457752e7ade006f792fa92ead0",
+    "protocol.md": "9857f69c5fa5e1e4b98736b4b0313645413ce6f4446893dd4a307152ee640932",
+    "repo65_annual.csv": "2e6f1051ea0b0bb90a829a1da73ac3f7c814b39a7659f7614fad41204de42083",
+    "repo65_boundary.csv": "eb979f24a2ae1ee6849b690fecffaa26d5a513b499aac44204a2fe8acaf05f94",
+    "repo65_day10.csv.gz": "a92bd592b3bbaa0a3dc53ba119210832a3ce8199a2e50c14d837ea2754a6756b",
+    "repo65_day5.csv.gz": "9c2cebcc610894b4c4e76c1b2c177fd76ebde90e4f2516aea0b7e01782599d9c",
+    "repo65_development.csv": "daca0bbbb13d836a32a4f67e167f10c95a357914de2301942611d60aa20f44f2",
+    "repo65_ic1.csv.gz": "2aa6262ca617b1c47042e0798bef866877ceb01ebc5d7287f4ea0cec01d78d14",
+    "repo65_ic10.csv.gz": "a4071aa08955b5d35acec554c393174395b3c97f9fae43c51760813ff9a9881a",
+    "repo65_ic5.csv.gz": "2e9b37a4f0fbaede8967d1bed0513872ed73e9439b6bb184768b6091d181461c",
+    "repo65_net.csv.gz": "b05a88aeb769464e2fe25ab586eb5ec60a224061b2848e004df596bb1b21511d",
+    "repo65_prelock_base.csv": "859202b5e302e15e6bdb08cb984ca7a25e169ed9f4a4c3d42ff290321ae8470f",
+    "repo65_summary.csv": "8dc0ce667374f9fcd7345f833767f218e121706de7a6dd4e3f0836a76098edc9",
+    "repo65_turnover.csv.gz": "cb8e11c7654d49f37623797bf65d74bd2eceac97257094eb267fd8f41ce2fead",
+    "screen.py": "7cca64dfb6c7523085acec495b2e27527e5635892bf7af8d28fcbabce0c3f320",
+    "selection.csv": "f65907a3a8fdf12bec30e44b6878a656d6d6687f2cdbac7ecfad402f7c6572e6",
+    "shares.py": "d230f17a78326befe1993b3354c574c2bed1a4b407d9fc7737aa8a77dbd00def",
+    "sp500_annual.csv": "8b6dfb14a4e509c265f7f87ec55330aaee765c1ab3705d170b182b1106199f91",
+    "sp500_boundary.csv": "cbee652d18e66c06b445389b5ae8fd6205fbe0412bea4a79c8e13f810ab66445",
+    "sp500_day10.csv.gz": "48f0ea25abfd9f7e44cbbbd979ead2a5314477ff4f0e0161bc68468f07b8780f",
+    "sp500_day5.csv.gz": "ab4106979a15b79e77cb4e38da844ce0817a5d32e04c09654e47c7f79e175568",
+    "sp500_development.csv": "960cc17fc56d36cdefbe8669d01bf371031d877e86e100d233e15edbcda6d8e5",
+    "sp500_ic1.csv.gz": "c85179c0f38ab471f0893b5afac79da6ab04dee62785dbbf667bedfc18fd60c2",
+    "sp500_ic10.csv.gz": "f99ea1942015d4409b2e9975a090b3a7ae7e70dd4699be524a35c7256f615101",
+    "sp500_ic5.csv.gz": "800454bd7a4e7e0a8abc1475dba77f141e5f57c3c548291ef73fd896e63a8395",
+    "sp500_net.csv.gz": "ea379ea864f55542cdaf1d3efede534d668a2c0b06ab62d35fc100bd69923bcf",
+    "sp500_prelock_base.csv": "c35735286676fbd178120610d34db204db8532e8ea51fc3d90db1d692ef322ed",
+    "sp500_summary.csv": "6cb3a9395156b27b75e0056557a8f14d68b9b9088e56d04edd97320cfd37576a",
+    "sp500_turnover.csv.gz": "8e1d6fd8e762160ea250ff2947dcb8ba27916217ae36330e170e8aaeb1568a80",
+    "survivors.csv": "2ea25938e896b362779a575e9e1406a1270680e27752078bd723805aaf5819fa",
+    "terminal.py": "87918c65d222ab030d08551d62620481f18d7482d802559f94506c3c73d22017",
+    "validation.csv": "79f797ee99e4ae9f9c7cb08f84163f85b4196ed5ea47acf26a3f5f1281c3b9c4",
+    "verify_dev.py": "2c0ed185e7161993bb73675d36f6eb8ffe857edfc1e25927c4d863c353007841",
+    "weights.json": "0c2e868e5e1518933b50f94b17aebcc8399a12c682668232fcc6233b385da0a9"
+  },
+  "frozen_utc": "2026-12-13T03:18:16.469061+00:00"
+}
