@@ -1,0 +1,6 @@
+- [x] Read rules and snapshot source
+- [ ] Audit Appendix A and pre-lock inputs
+- [ ] Freeze screen and execution definitions
+- [ ] Screen repo, then S&P
+- [ ] Freeze weights, attack and open holdout once
+- [ ] Verify and journal

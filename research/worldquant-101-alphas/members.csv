@@ -1,0 +1,504 @@
+ticker,company,sector,added,repo,subindustry,industry
+MMM,3M,Industrials,1957-03-04,False,Industrial Conglomerates,Industrial Conglomerates
+AOS,A. O. Smith,Industrials,2017-07-26,False,Building Products,Building Products
+ABT,Abbott Laboratories,Health Care,1957-03-04,True,Health Care Equipment,Health Care Equipment & Supplies
+ABBV,AbbVie,Health Care,2012-12-31,True,Biotechnology,Biotechnology
+ACN,Accenture,Information Technology,2011-07-06,False,IT Consulting & Other Services,IT Services
+ADBE,Adobe Inc.,Information Technology,1997-05-05,True,Application Software,Software
+AMD,Advanced Micro Devices,Information Technology,2017-03-20,True,Semiconductors,Semiconductors & Semiconductor Equipment
+AFL,Aflac,Financials,1999-05-28,False,Life & Health Insurance,Insurance
+A,Agilent Technologies,Health Care,2000-06-05,False,Life Sciences Tools & Services,Life Sciences Tools & Services
+APD,Air Products,Materials,1985-04-30,False,Industrial Gases,Chemicals
+ABNB,Airbnb,Consumer Discretionary,2023-09-18,False,"Hotels, Resorts & Cruise Lines","Hotels, Restaurants & Leisure"
+AKAM,Akamai Technologies,Information Technology,2007-07-12,False,Internet Services & Infrastructure,IT Services
+ALB,Albemarle Corporation,Materials,2016-07-01,False,Specialty Chemicals,Chemicals
+ARE,Alexandria Real Estate Equities,Real Estate,2017-03-20,False,Office REITs,Office REITs
+ALGN,Align Technology,Health Care,2017-06-19,False,Health Care Supplies,Health Care Equipment & Supplies
+ALLE,Allegion,Industrials,2013-12-02,False,Building Products,Building Products
+LNT,Alliant Energy,Utilities,2016-07-01,False,Electric Utilities,Electric Utilities
+ALL,Allstate,Financials,1995-07-13,False,Property & Casualty Insurance,Insurance
+GOOGL,Alphabet Inc. (Class A),Communication Services,2006-04-03,True,Interactive Media & Services,Interactive Media & Services
+GOOG,Alphabet Inc. (Class C),Communication Services,2014-04-03,False,Interactive Media & Services,Interactive Media & Services
+MO,Altria,Consumer Staples,1957-03-04,False,Tobacco,Tobacco
+AMZN,Amazon,Consumer Discretionary,2005-11-18,True,Broadline Retail,Broadline Retail
+AMCR,Amcor,Materials,2019-06-07,False,Paper & Plastic Packaging Products & Materials,Containers & Packaging
+AEE,Ameren,Utilities,1991-09-19,False,Multi-Utilities,Multi-Utilities
+AEP,American Electric Power,Utilities,1957-03-04,False,Electric Utilities,Electric Utilities
+AXP,American Express,Financials,1976-06-30,True,Consumer Finance,Consumer Finance
+AIG,American International Group,Financials,1980-03-31,False,Multi-line Insurance,Insurance
+AMT,American Tower,Real Estate,2007-11-19,False,Telecom Tower REITs,Specialized REITs
+AWK,American Water Works,Utilities,2016-03-04,False,Water Utilities,Water Utilities
+AMP,Ameriprise Financial,Financials,2005-10-03,False,Asset Management & Custody Banks,Capital Markets
+AME,Ametek,Industrials,2013-09-23,False,Electrical Components & Equipment,Electrical Equipment
+AMGN,Amgen,Health Care,1992-01-02,True,Biotechnology,Biotechnology
+APH,Amphenol,Information Technology,2008-09-30,False,Electronic Components,"Electronic Equipment, Instruments & Components"
+ADI,Analog Devices,Information Technology,1999-10-12,False,Semiconductors,Semiconductors & Semiconductor Equipment
+AON,Aon plc,Financials,1996-04-23,False,Insurance Brokers,Insurance
+APA,APA Corporation,Energy,1997-07-28,False,Oil & Gas Exploration & Production,"Oil, Gas & Consumable Fuels"
+APO,Apollo Global Management,Financials,2024-12-23,False,Asset Management & Custody Banks,Capital Markets
+AAPL,Apple Inc.,Information Technology,1982-11-30,True,"Technology Hardware, Storage & Peripherals","Technology Hardware, Storage & Peripherals"
+AMAT,Applied Materials,Information Technology,1995-03-16,False,Semiconductor Materials & Equipment,Semiconductors & Semiconductor Equipment
+APP,AppLovin,Communication Services,2025-09-22,False,Advertising,Media
+APTV,Aptiv,Consumer Discretionary,2012-12-24,False,Automotive Parts & Equipment,Automobile Components
+ACGL,Arch Capital Group,Financials,2022-11-01,False,Property & Casualty Insurance,Insurance
+ADM,Archer Daniels Midland,Consumer Staples,1957-03-04,False,Agricultural Products & Services,Food Products
+ARES,Ares Management,Financials,2025-12-11,False,Asset Management & Custody Banks,Capital Markets
+ANET,Arista Networks,Information Technology,2018-08-28,False,Communications Equipment,Communications Equipment
+AJG,Arthur J. Gallagher & Co.,Financials,2016-05-31,False,Insurance Brokers,Insurance
+AIZ,Assurant,Financials,2007-04-10,False,Multi-line Insurance,Insurance
+T,AT&T,Communication Services,1983-11-30,False,Integrated Telecommunication Services,Diversified Telecommunication Services
+ATO,Atmos Energy,Utilities,2019-02-15,False,Gas Utilities,Gas Utilities
+ADSK,Autodesk,Information Technology,1989-12-01,False,Application Software,Software
+ADP,Automatic Data Processing,Industrials,1981-03-31,False,Human Resource & Employment Services,Professional Services
+AZO,AutoZone,Consumer Discretionary,1997-01-02,False,Automotive Retail,Specialty Retail
+AVY,Avery Dennison,Materials,1987-12-31,False,Paper & Plastic Packaging Products & Materials,Containers & Packaging
+AXON,Axon Enterprise,Industrials,2023-05-04,False,Aerospace & Defense,Aerospace & Defense
+BKR,Baker Hughes,Energy,2017-07-07,False,Oil & Gas Equipment & Services,Energy Equipment & Services
+BALL,Ball Corporation,Materials,1984-10-31,False,"Metal, Glass & Plastic Containers",Containers & Packaging
+BAC,Bank of America,Financials,1976-06-30,True,Diversified Banks,Banks
+BAX,Baxter International,Health Care,1972-09-30,False,Health Care Equipment,Health Care Equipment & Supplies
+BDX,Becton Dickinson,Health Care,1972-09-30,False,Health Care Equipment,Health Care Equipment & Supplies
+BRK-B,Berkshire Hathaway,Financials,2010-02-16,True,Multi-Sector Holdings,Financial Services
+BBY,Best Buy,Consumer Discretionary,1999-06-29,False,Computer & Electronics Retail,Specialty Retail
+BIIB,Biogen,Health Care,2003-11-13,False,Biotechnology,Biotechnology
+BLK,BlackRock,Financials,2011-04-04,True,Asset Management & Custody Banks,Capital Markets
+BX,Blackstone Inc.,Financials,2023-09-18,False,Asset Management & Custody Banks,Capital Markets
+XYZ,"Block, Inc.",Financials,2025-07-23,False,Transaction & Payment Processing Services,Financial Services
+BE,Bloom Energy,Industrials,2026-09-21,False,Electrical Components & Equipment,Electrical Equipment
+BNY,BNY Mellon,Financials,1995-03-31,False,Asset Management & Custody Banks,Capital Markets
+BA,Boeing,Industrials,1957-03-04,True,Aerospace & Defense,Aerospace & Defense
+BKNG,Booking Holdings,Consumer Discretionary,2009-11-06,False,"Hotels, Resorts & Cruise Lines","Hotels, Restaurants & Leisure"
+BSX,Boston Scientific,Health Care,1995-02-24,False,Health Care Equipment,Health Care Equipment & Supplies
+BMY,Bristol Myers Squibb,Health Care,1957-03-04,False,Pharmaceuticals,Pharmaceuticals
+AVGO,Broadcom,Information Technology,2014-05-08,True,Semiconductors,Semiconductors & Semiconductor Equipment
+BR,Broadridge Financial Solutions,Industrials,2018-06-18,False,Data Processing & Outsourced Services,Professional Services
+BRO,Brown & Brown,Financials,2021-09-20,False,Insurance Brokers,Insurance
+BF-B,Brown–Forman,Consumer Staples,1982-10-31,False,Distillers & Vintners,Beverages
+BG,Bunge Global,Consumer Staples,2023-03-15,False,Agricultural Products & Services,Food Products
+BXP,"BXP, Inc.",Real Estate,2006-04-03,False,Office REITs,Office REITs
+CHRW,C.H. Robinson,Industrials,2007-03-02,False,Air Freight & Logistics,Air Freight & Logistics
+CDNS,Cadence Design Systems,Information Technology,2017-09-18,False,Application Software,Software
+CPT,Camden Property Trust,Real Estate,2022-04-04,False,Multi-Family Residential REITs,Residential REITs
+COF,Capital One,Financials,1998-07-01,False,Consumer Finance,Consumer Finance
+CAH,Cardinal Health,Health Care,1997-05-27,False,Health Care Distributors,Health Care Providers & Services
+CCL,Carnival Corporation,Consumer Discretionary,1998-12-22,False,"Hotels, Resorts & Cruise Lines","Hotels, Restaurants & Leisure"
+CARR,Carrier Global,Industrials,2020-04-03,False,Building Products,Building Products
+CVNA,Carvana,Consumer Discretionary,2025-12-22,False,Automotive Retail,Specialty Retail
+CASY,Casey's,Consumer Staples,2026-04-09,False,Food Retail,Consumer Staples Distribution & Retail
+CAT,Caterpillar Inc.,Industrials,1957-03-04,True,Construction Machinery & Heavy Transportation Equipment,Machinery
+CBOE,Cboe Global Markets,Financials,2017-03-01,False,Financial Exchanges & Data,Capital Markets
+CBRE,CBRE Group,Real Estate,2006-11-10,False,Real Estate Services,Real Estate Management & Development
+CDW,CDW Corporation,Information Technology,2019-09-23,False,Technology Distributors,"Electronic Equipment, Instruments & Components"
+COR,Cencora,Health Care,2001-08-30,False,Health Care Distributors,Health Care Providers & Services
+CNC,Centene Corporation,Health Care,2016-03-30,False,Managed Health Care,Health Care Providers & Services
+CNP,CenterPoint Energy,Utilities,1985-07-31,False,Multi-Utilities,Multi-Utilities
+CF,CF Industries,Materials,2008-08-27,False,Fertilizers & Agricultural Chemicals,Chemicals
+CRL,Charles River Laboratories,Health Care,2021-05-14,False,Life Sciences Tools & Services,Life Sciences Tools & Services
+SCHW,Charles Schwab Corporation,Financials,1997-06-02,False,Investment Banking & Brokerage,Capital Markets
+CHTR,Charter Communications,Communication Services,2016-09-08,False,Cable & Satellite,Media
+CVX,Chevron Corporation,Energy,1957-03-04,True,Integrated Oil & Gas,"Oil, Gas & Consumable Fuels"
+CMG,Chipotle Mexican Grill,Consumer Discretionary,2011-04-28,False,Restaurants,"Hotels, Restaurants & Leisure"
+CB,Chubb Limited,Financials,2010-07-15,False,Property & Casualty Insurance,Insurance
+CHD,Church & Dwight,Consumer Staples,2015-12-29,False,Household Products,Household Products
+CIEN,Ciena,Information Technology,2026-02-09,False,Communications Equipment,Communications Equipment
+CI,Cigna,Health Care,1976-06-30,False,Health Care Services,Health Care Providers & Services
+CINF,Cincinnati Financial,Financials,1997-12-18,False,Property & Casualty Insurance,Insurance
+CTAS,Cintas,Industrials,2001-03-01,False,Diversified Support Services,Commercial Services & Supplies
+CSCO,Cisco,Information Technology,1993-12-01,True,Communications Equipment,Communications Equipment
+C,Citigroup,Financials,1988-05-31,True,Diversified Banks,Banks
+CFG,Citizens Financial Group,Financials,2016-01-29,False,Regional Banks,Banks
+CLX,Clorox,Consumer Staples,1969-03-31,False,Household Products,Household Products
+CME,CME Group,Financials,2006-08-11,False,Financial Exchanges & Data,Capital Markets
+CMS,CMS Energy,Utilities,1957-03-04,False,Multi-Utilities,Multi-Utilities
+KO,Coca-Cola Company (The),Consumer Staples,1957-03-04,True,Soft Drinks & Non-alcoholic Beverages,Beverages
+CTSH,Cognizant,Information Technology,2006-11-17,False,IT Consulting & Other Services,IT Services
+COHR,Coherent Corp.,Information Technology,2026-03-23,False,Electronic Components,"Electronic Equipment, Instruments & Components"
+COIN,Coinbase,Financials,2025-05-19,False,Financial Exchanges & Data,Capital Markets
+CL,Colgate-Palmolive,Consumer Staples,1957-03-04,False,Household Products,Household Products
+CMCSA,Comcast,Communication Services,2002-11-19,False,Cable & Satellite,Media
+FIX,Comfort Systems USA,Industrials,2025-12-22,False,Construction & Engineering,Construction & Engineering
+COP,ConocoPhillips,Energy,1957-03-04,True,Oil & Gas Exploration & Production,"Oil, Gas & Consumable Fuels"
+ED,Consolidated Edison,Utilities,1957-03-04,False,Multi-Utilities,Multi-Utilities
+STZ,Constellation Brands,Consumer Staples,2005-07-01,False,Distillers & Vintners,Beverages
+CEG,Constellation Energy,Utilities,2022-02-02,False,Electric Utilities,Electric Utilities
+COO,Cooper Companies (The),Health Care,2016-09-23,False,Health Care Supplies,Health Care Equipment & Supplies
+CPRT,Copart,Industrials,2018-07-02,False,Diversified Support Services,Commercial Services & Supplies
+GLW,Corning Inc.,Information Technology,1995-02-27,False,Electronic Components,"Electronic Equipment, Instruments & Components"
+CPAY,Corpay,Financials,2018-06-20,False,Transaction & Payment Processing Services,Financial Services
+CSGP,CoStar Group,Real Estate,2022-09-19,False,Real Estate Services,Real Estate Management & Development
+COST,Costco,Consumer Staples,1993-10-01,True,Consumer Staples Merchandise Retail,Consumer Staples Distribution & Retail
+CRH,CRH plc,Materials,2025-12-22,False,Construction Materials,Construction Materials
+CRWD,CrowdStrike,Information Technology,2024-06-24,False,Systems Software,Software
+CCI,Crown Castle,Real Estate,2012-03-14,False,Telecom Tower REITs,Specialized REITs
+CSX,CSX Corporation,Industrials,1957-03-04,False,Rail Transportation,Ground Transportation
+CMI,Cummins,Industrials,1965-03-31,False,Construction Machinery & Heavy Transportation Equipment,Machinery
+CVS,CVS Health,Health Care,1957-03-04,False,Health Care Services,Health Care Providers & Services
+DHR,Danaher Corporation,Health Care,1998-11-18,False,Life Sciences Tools & Services,Life Sciences Tools & Services
+DRI,Darden Restaurants,Consumer Discretionary,1995-05-31,False,Restaurants,"Hotels, Restaurants & Leisure"
+DDOG,Datadog,Information Technology,2025-07-09,False,Application Software,Software
+DVA,DaVita,Health Care,2008-07-31,False,Health Care Services,Health Care Providers & Services
+DECK,Deckers Brands,Consumer Discretionary,2024-03-18,False,Footwear,"Textiles, Apparel & Luxury Goods"
+DE,Deere & Company,Industrials,1957-03-04,True,Agricultural & Farm Machinery,Machinery
+DELL,Dell Technologies,Information Technology,2024-09-23,False,"Technology Hardware, Storage & Peripherals","Technology Hardware, Storage & Peripherals"
+DAL,Delta Air Lines,Industrials,2013-09-11,False,Passenger Airlines,Passenger Airlines
+DVN,Devon Energy,Energy,2000-08-30,False,Oil & Gas Exploration & Production,"Oil, Gas & Consumable Fuels"
+DXCM,Dexcom,Health Care,2020-05-12,False,Health Care Equipment,Health Care Equipment & Supplies
+FANG,Diamondback Energy,Energy,2018-12-03,False,Oil & Gas Exploration & Production,"Oil, Gas & Consumable Fuels"
+DLR,Digital Realty,Real Estate,2016-05-18,False,Data Center REITs,Specialized REITs
+DG,Dollar General,Consumer Staples,2012-12-03,False,Consumer Staples Merchandise Retail,Consumer Staples Distribution & Retail
+DLTR,Dollar Tree,Consumer Staples,2011-12-19,False,Consumer Staples Merchandise Retail,Consumer Staples Distribution & Retail
+D,Dominion Energy,Utilities,2016-11-30,False,Multi-Utilities,Multi-Utilities
+DPZ,Domino's,Consumer Discretionary,2020-05-12,False,Restaurants,"Hotels, Restaurants & Leisure"
+DASH,DoorDash,Consumer Discretionary,2025-03-24,False,Specialized Consumer Services,Diversified Consumer Services
+DOV,Dover Corporation,Industrials,1985-10-31,False,Industrial Machinery & Supplies & Components,Machinery
+DOW,Dow Inc.,Materials,2019-04-01,False,Commodity Chemicals,Chemicals
+DHI,D. R. Horton,Consumer Discretionary,2005-06-22,False,Homebuilding,Household Durables
+DTE,DTE Energy,Utilities,1957-03-04,False,Multi-Utilities,Multi-Utilities
+DUK,Duke Energy,Utilities,1976-06-30,True,Electric Utilities,Electric Utilities
+DD,DuPont,Industrials,2019-06-03,False,Industrial Conglomerates,Industrial Conglomerates
+ETN,Eaton Corporation,Industrials,1957-03-04,False,Electrical Components & Equipment,Electrical Equipment
+EBAY,eBay Inc.,Consumer Discretionary,2002-07-22,False,Broadline Retail,Broadline Retail
+ECHO,EchoStar,Communication Services,2026-03-23,False,Wireless Telecommunication Services,Wireless Telecommunication Services
+ECL,Ecolab,Materials,1989-01-31,False,Specialty Chemicals,Chemicals
+EIX,Edison International,Utilities,1957-03-04,False,Electric Utilities,Electric Utilities
+EW,Edwards Lifesciences,Health Care,2011-04-01,False,Health Care Equipment,Health Care Equipment & Supplies
+ELV,Elevance Health,Health Care,2002-07-25,False,Managed Health Care,Health Care Providers & Services
+EME,Emcor,Industrials,2025-09-22,False,Construction & Engineering,Construction & Engineering
+EMR,Emerson Electric,Industrials,1965-03-31,False,Electrical Components & Equipment,Electrical Equipment
+ETR,Entergy,Utilities,1957-03-04,False,Electric Utilities,Electric Utilities
+EOG,EOG Resources,Energy,2000-11-02,True,Oil & Gas Exploration & Production,"Oil, Gas & Consumable Fuels"
+EQT,EQT Corporation,Energy,2022-10-03,False,Oil & Gas Exploration & Production,"Oil, Gas & Consumable Fuels"
+EFX,Equifax,Industrials,1997-06-19,False,Research & Consulting Services,Professional Services
+EQIX,Equinix,Real Estate,2015-03-20,False,Data Center REITs,Specialized REITs
+ERIE,Erie Indemnity,Financials,2024-09-23,False,Insurance Brokers,Insurance
+ESS,Essex Property Trust,Real Estate,2014-04-02,False,Multi-Family Residential REITs,Residential REITs
+EL,Estée Lauder Companies (The),Consumer Staples,2006-01-05,False,Personal Care Products,Personal Care Products
+EG,Everest Group,Financials,2017-06-19,False,Reinsurance,Insurance
+EVRG,Evergy,Utilities,2018-06-05,False,Electric Utilities,Electric Utilities
+P,Everpure,Information Technology,2026-09-21,False,"Technology Hardware, Storage & Peripherals","Technology Hardware, Storage & Peripherals"
+ES,Eversource Energy,Utilities,2009-07-24,False,Electric Utilities,Electric Utilities
+EXC,Exelon,Utilities,1957-03-04,False,Electric Utilities,Electric Utilities
+EXE,Expand Energy,Energy,2025-03-24,False,Oil & Gas Exploration & Production,"Oil, Gas & Consumable Fuels"
+EXPE,Expedia Group,Consumer Discretionary,2007-10-02,False,"Hotels, Resorts & Cruise Lines","Hotels, Restaurants & Leisure"
+EXPD,Expeditors International,Industrials,2007-10-10,False,Air Freight & Logistics,Air Freight & Logistics
+EXR,Extra Space Storage,Real Estate,2016-01-19,False,Self-Storage REITs,Specialized REITs
+XOM,ExxonMobil,Energy,1957-03-04,True,Integrated Oil & Gas,"Oil, Gas & Consumable Fuels"
+FFIV,"F5, Inc.",Information Technology,2010-12-20,False,Communications Equipment,Communications Equipment
+FDS,FactSet,Financials,2021-12-20,False,Financial Exchanges & Data,Capital Markets
+FICO,Fair Isaac,Information Technology,2023-03-20,False,Application Software,Software
+FAST,Fastenal,Industrials,2008-09-15,False,Trading Companies & Distributors,Trading Companies & Distributors
+FRT,Federal Realty Investment Trust,Real Estate,2016-02-01,False,Retail REITs,Retail REITs
+FDX,FedEx,Industrials,1980-12-31,False,Air Freight & Logistics,Air Freight & Logistics
+FDXF,FedEx Freight,Industrials,2026-06-01,False,Cargo Ground Transportation,Ground Transportation
+FERG,Ferguson Enterprises,Industrials,2026-08-05,False,Trading Companies & Distributors,Trading Companies & Distributors
+FIS,Fidelity National Information Services,Financials,2006-11-10,False,Transaction & Payment Processing Services,Financial Services
+FITB,Fifth Third Bancorp,Financials,1996-03-29,False,Regional Banks,Banks
+FSLR,First Solar,Information Technology,2022-12-19,False,Semiconductors,Semiconductors & Semiconductor Equipment
+FE,FirstEnergy,Utilities,1997-11-28,False,Electric Utilities,Electric Utilities
+FISV,Fiserv,Financials,2001-04-02,False,Transaction & Payment Processing Services,Financial Services
+FLEX,Flex Ltd.,Information Technology,2026-06-22,False,Electronic Manufacturing Services,"Electronic Equipment, Instruments & Components"
+F,Ford Motor Company,Consumer Discretionary,1957-03-04,False,Automobile Manufacturers,Automobiles
+FTNT,Fortinet,Information Technology,2018-10-11,False,Systems Software,Software
+FTV,Fortive,Industrials,2016-07-01,False,Industrial Machinery & Supplies & Components,Machinery
+FOXA,Fox Corporation (Class A),Communication Services,2019-03-19,False,Broadcasting,Media
+FOX,Fox Corporation (Class B),Communication Services,2019-03-19,False,Broadcasting,Media
+BEN,Franklin Resources,Financials,1998-04-30,False,Asset Management & Custody Banks,Capital Markets
+FCX,Freeport-McMoRan,Materials,2011-07-01,True,Copper,Metals & Mining
+GRMN,Garmin,Consumer Discretionary,2012-12-12,False,Consumer Electronics,Household Durables
+IT,Gartner,Information Technology,2017-04-05,False,IT Consulting & Other Services,IT Services
+GE,GE Aerospace,Industrials,1957-03-04,True,Aerospace & Defense,Aerospace & Defense
+GEHC,GE HealthCare,Health Care,2023-01-04,False,Health Care Equipment,Health Care Equipment & Supplies
+GEV,GE Vernova,Industrials,2024-04-02,False,Heavy Electrical Equipment,Electrical Equipment
+GEN,Gen Digital,Information Technology,2003-03-25,False,Systems Software,Software
+GNRC,Generac,Industrials,2021-03-22,False,Heavy Electrical Equipment,Electrical Equipment
+GD,General Dynamics,Industrials,1957-03-04,False,Aerospace & Defense,Aerospace & Defense
+GIS,General Mills,Consumer Staples,1957-03-04,False,Packaged Foods & Meats,Food Products
+GM,General Motors,Consumer Discretionary,2013-06-06,False,Automobile Manufacturers,Automobiles
+GPC,Genuine Parts Company,Consumer Discretionary,1973-12-31,False,Distributors,Distributors
+GILD,Gilead Sciences,Health Care,2004-07-01,False,Biotechnology,Biotechnology
+GPN,Global Payments,Financials,2016-04-25,False,Transaction & Payment Processing Services,Financial Services
+GL,Globe Life,Financials,1989-04-30,False,Life & Health Insurance,Insurance
+GDDY,GoDaddy,Information Technology,2024-06-24,False,Internet Services & Infrastructure,IT Services
+GS,Goldman Sachs,Financials,2002-07-22,True,Investment Banking & Brokerage,Capital Markets
+HAL,Halliburton,Energy,1957-03-04,False,Oil & Gas Equipment & Services,Energy Equipment & Services
+HIG,Hartford (The),Financials,1957-03-04,False,Property & Casualty Insurance,Insurance
+HAS,Hasbro,Consumer Discretionary,1984-09-30,False,Leisure Products,Leisure Products
+HCA,HCA Healthcare,Health Care,2015-01-27,False,Health Care Facilities,Health Care Providers & Services
+DOC,Healthpeak Properties,Real Estate,2008-03-31,False,Health Care REITs,Health Care REITs
+HSIC,Henry Schein,Health Care,2015-03-17,False,Health Care Distributors,Health Care Providers & Services
+HSY,Hershey Company (The),Consumer Staples,1957-03-04,False,Packaged Foods & Meats,Food Products
+HPE,Hewlett Packard Enterprise,Information Technology,2015-11-02,False,"Technology Hardware, Storage & Peripherals","Technology Hardware, Storage & Peripherals"
+HLT,Hilton Worldwide,Consumer Discretionary,2017-06-19,False,"Hotels, Resorts & Cruise Lines","Hotels, Restaurants & Leisure"
+HD,Home Depot (The),Consumer Discretionary,1988-03-31,True,Home Improvement Retail,Specialty Retail
+HONA,Honeywell Aerospace,Industrials,2026-06-29,False,Aerospace & Defense,Aerospace & Defense
+HON,Honeywell Technologies,Industrials,1957-03-04,True,Industrial Conglomerates,Industrial Conglomerates
+HRL,Hormel Foods,Consumer Staples,2009-03-04,False,Packaged Foods & Meats,Food Products
+HST,Host Hotels & Resorts,Real Estate,2007-03-20,False,Hotel & Resort REITs,Hotel & Resort REITs
+HWM,Howmet Aerospace,Industrials,2016-10-21,False,Aerospace & Defense,Aerospace & Defense
+HPQ,HP Inc.,Information Technology,1974-12-31,False,"Technology Hardware, Storage & Peripherals","Technology Hardware, Storage & Peripherals"
+HUBB,Hubbell Incorporated,Industrials,2023-10-18,False,Industrial Machinery & Supplies & Components,Machinery
+HUM,Humana,Health Care,2012-12-10,False,Managed Health Care,Health Care Providers & Services
+HBAN,Huntington Bancshares,Financials,1997-08-28,False,Regional Banks,Banks
+HII,Huntington Ingalls Industries,Industrials,2018-01-03,False,Aerospace & Defense,Aerospace & Defense
+IBM,IBM,Information Technology,1957-03-04,True,IT Consulting & Other Services,IT Services
+IEX,IDEX Corporation,Industrials,2019-08-09,False,Industrial Machinery & Supplies & Components,Machinery
+IDXX,Idexx Laboratories,Health Care,2017-01-05,False,Health Care Equipment,Health Care Equipment & Supplies
+ITW,Illinois Tool Works,Industrials,1986-02-28,False,Industrial Machinery & Supplies & Components,Machinery
+ILMN,"Illumina, Inc.",Health Care,2026-09-21,False,Life Sciences Tools & Services,Life Sciences Tools & Services
+INCY,Incyte,Health Care,2017-02-28,False,Biotechnology,Biotechnology
+IR,Ingersoll Rand,Industrials,2020-03-03,False,Industrial Machinery & Supplies & Components,Machinery
+PODD,Insulet Corporation,Health Care,2023-03-15,False,Health Care Equipment,Health Care Equipment & Supplies
+INTC,Intel,Information Technology,1976-12-31,True,Semiconductors,Semiconductors & Semiconductor Equipment
+IBKR,Interactive Brokers,Financials,2025-08-28,False,Investment Banking & Brokerage,Capital Markets
+ICE,Intercontinental Exchange,Financials,2007-09-26,False,Financial Exchanges & Data,Capital Markets
+IFF,International Flavors & Fragrances,Materials,1976-03-31,False,Specialty Chemicals,Chemicals
+IP,International Paper,Materials,1957-03-04,False,Paper & Plastic Packaging Products & Materials,Containers & Packaging
+INTU,Intuit,Information Technology,2000-12-05,False,Application Software,Software
+ISRG,Intuitive Surgical,Health Care,2008-06-02,False,Health Care Equipment,Health Care Equipment & Supplies
+IVZ,Invesco,Financials,2008-08-21,False,Asset Management & Custody Banks,Capital Markets
+INVH,Invitation Homes,Real Estate,2022-09-19,False,Single-Family Residential REITs,Residential REITs
+IQV,IQVIA,Health Care,2017-08-29,False,Life Sciences Tools & Services,Life Sciences Tools & Services
+IRM,Iron Mountain,Real Estate,2009-01-06,False,Other Specialized REITs,Specialized REITs
+JBHT,J.B. Hunt,Industrials,2015-07-01,False,Cargo Ground Transportation,Ground Transportation
+JBL,Jabil,Information Technology,2023-12-18,False,Electronic Manufacturing Services,"Electronic Equipment, Instruments & Components"
+JKHY,Jack Henry & Associates,Financials,2018-11-13,False,Transaction & Payment Processing Services,Financial Services
+J,Jacobs Solutions,Industrials,2007-10-26,False,Construction & Engineering,Construction & Engineering
+JNJ,Johnson & Johnson,Health Care,1973-06-30,True,Pharmaceuticals,Pharmaceuticals
+JCI,Johnson Controls,Industrials,2010-08-27,False,Building Products,Building Products
+JPM,JPMorgan Chase,Financials,1975-06-30,True,Diversified Banks,Banks
+KDP,Keurig Dr Pepper,Consumer Staples,2022-06-21,False,Soft Drinks & Non-alcoholic Beverages,Beverages
+KEY,KeyCorp,Financials,1994-03-01,False,Regional Banks,Banks
+KEYS,Keysight Technologies,Information Technology,2018-11-06,False,Electronic Equipment & Instruments,"Electronic Equipment, Instruments & Components"
+KMB,Kimberly-Clark,Consumer Staples,1957-03-04,False,Household Products,Household Products
+KIM,Kimco Realty,Real Estate,2006-04-04,False,Retail REITs,Retail REITs
+KMI,Kinder Morgan,Energy,2012-05-25,False,Oil & Gas Storage & Transportation,"Oil, Gas & Consumable Fuels"
+KKR,KKR & Co.,Financials,2024-06-24,False,Asset Management & Custody Banks,Capital Markets
+KLAC,KLA Corporation,Information Technology,1997-09-30,False,Semiconductor Materials & Equipment,Semiconductors & Semiconductor Equipment
+KHC,Kraft Heinz,Consumer Staples,2015-07-06,False,Packaged Foods & Meats,Food Products
+KR,Kroger,Consumer Staples,1957-03-04,False,Food Retail,Consumer Staples Distribution & Retail
+LHX,L3Harris,Industrials,2008-09-22,False,Aerospace & Defense,Aerospace & Defense
+LH,Labcorp,Health Care,2004-11-01,False,Health Care Services,Health Care Providers & Services
+LRCX,Lam Research,Information Technology,2012-06-29,False,Semiconductor Materials & Equipment,Semiconductors & Semiconductor Equipment
+LVS,Las Vegas Sands,Consumer Discretionary,2019-10-03,False,Casinos & Gaming,"Hotels, Restaurants & Leisure"
+LDOS,Leidos,Industrials,2019-08-09,False,Diversified Support Services,Commercial Services & Supplies
+LEN,Lennar,Consumer Discretionary,2005-10-04,False,Homebuilding,Household Durables
+LII,Lennox International,Industrials,2024-12-23,False,Building Products,Building Products
+LLY,Lilly (Eli),Health Care,1970-12-31,True,Pharmaceuticals,Pharmaceuticals
+LIN,Linde plc,Materials,1992-07-01,False,Industrial Gases,Chemicals
+LYV,Live Nation Entertainment,Communication Services,2019-12-23,False,Movies & Entertainment,Entertainment
+LMT,Lockheed Martin,Industrials,1957-03-04,True,Aerospace & Defense,Aerospace & Defense
+L,Loews Corporation,Financials,1995-05-31,False,Multi-line Insurance,Insurance
+LOW,Lowe's,Consumer Discretionary,1984-02-29,True,Home Improvement Retail,Specialty Retail
+LULU,Lululemon Athletica,Consumer Discretionary,2023-10-18,False,"Apparel, Accessories & Luxury Goods","Textiles, Apparel & Luxury Goods"
+LITE,Lumentum,Information Technology,2026-03-23,False,Communications Equipment,Communications Equipment
+LYB,LyondellBasell,Materials,2012-09-05,False,Specialty Chemicals,Chemicals
+MTB,M&T Bank,Financials,2004-02-23,False,Regional Banks,Banks
+MPC,Marathon Petroleum,Energy,2011-07-01,False,Oil & Gas Refining & Marketing,"Oil, Gas & Consumable Fuels"
+MAR,Marriott International,Consumer Discretionary,1998-05-29,False,"Hotels, Resorts & Cruise Lines","Hotels, Restaurants & Leisure"
+MRSH,Marsh McLennan,Financials,1987-08-31,False,Insurance Brokers,Insurance
+MLM,Martin Marietta Materials,Materials,2014-07-02,False,Construction Materials,Construction Materials
+MRVL,Marvell Technology,Information Technology,2026-06-22,False,Semiconductors,Semiconductors & Semiconductor Equipment
+MAS,Masco,Industrials,1981-06-30,False,Building Products,Building Products
+MA,Mastercard,Financials,2008-07-18,False,Transaction & Payment Processing Services,Financial Services
+MKC,McCormick & Company,Consumer Staples,2003-03-20,False,Packaged Foods & Meats,Food Products
+MCD,McDonald's,Consumer Discretionary,1970-06-30,True,Restaurants,"Hotels, Restaurants & Leisure"
+MCK,McKesson,Health Care,1999-01-13,False,Health Care Distributors,Health Care Providers & Services
+MDT,Medtronic,Health Care,1986-10-31,False,Health Care Equipment,Health Care Equipment & Supplies
+MRK,Merck & Co.,Health Care,1957-03-04,True,Pharmaceuticals,Pharmaceuticals
+META,Meta Platforms,Communication Services,2013-12-23,True,Interactive Media & Services,Interactive Media & Services
+MET,MetLife,Financials,2000-12-11,False,Life & Health Insurance,Insurance
+MTD,Mettler Toledo,Health Care,2016-09-06,False,Life Sciences Tools & Services,Life Sciences Tools & Services
+MGM,MGM Resorts,Consumer Discretionary,2017-07-26,False,Casinos & Gaming,"Hotels, Restaurants & Leisure"
+MCHP,Microchip Technology,Information Technology,2007-09-07,False,Semiconductors,Semiconductors & Semiconductor Equipment
+MU,Micron Technology,Information Technology,1994-09-27,False,Semiconductors,Semiconductors & Semiconductor Equipment
+MSFT,Microsoft,Information Technology,1994-06-01,True,Systems Software,Software
+MAA,Mid-America Apartment Communities,Real Estate,2016-12-02,False,Multi-Family Residential REITs,Residential REITs
+MRNA,Moderna,Health Care,2021-07-21,False,Biotechnology,Biotechnology
+MDLZ,Mondelez International,Consumer Staples,2012-10-02,True,Packaged Foods & Meats,Food Products
+MPWR,Monolithic Power Systems,Information Technology,2021-02-12,False,Semiconductors,Semiconductors & Semiconductor Equipment
+MNST,Monster Beverage,Consumer Staples,2012-06-28,False,Soft Drinks & Non-alcoholic Beverages,Beverages
+MCO,Moody's Corporation,Financials,1998-07-01,False,Financial Exchanges & Data,Capital Markets
+MS,Morgan Stanley,Financials,1993-07-29,True,Investment Banking & Brokerage,Capital Markets
+MOS,Mosaic Company (The),Materials,2011-09-26,False,Fertilizers & Agricultural Chemicals,Chemicals
+MSI,Motorola Solutions,Information Technology,1957-03-04,False,Communications Equipment,Communications Equipment
+MSCI,MSCI,Financials,2018-04-04,False,Financial Exchanges & Data,Capital Markets
+NDAQ,"Nasdaq, Inc.",Financials,2008-10-22,False,Financial Exchanges & Data,Capital Markets
+NTAP,NetApp,Information Technology,1999-06-25,False,"Technology Hardware, Storage & Peripherals","Technology Hardware, Storage & Peripherals"
+NFLX,Netflix,Communication Services,2010-12-20,False,Movies & Entertainment,Entertainment
+NEM,Newmont,Materials,1969-06-30,False,Gold,Metals & Mining
+NWSA,News Corp (Class A),Communication Services,2013-08-01,False,Publishing,Media
+NWS,News Corp (Class B),Communication Services,2015-09-18,False,Publishing,Media
+NEE,NextEra Energy,Utilities,1976-06-30,True,Multi-Utilities,Multi-Utilities
+NKE,"Nike, Inc.",Consumer Discretionary,1988-11-30,True,"Apparel, Accessories & Luxury Goods","Textiles, Apparel & Luxury Goods"
+NI,NiSource,Utilities,2000-11-02,False,Multi-Utilities,Multi-Utilities
+NDSN,Nordson Corporation,Industrials,2022-02-15,False,Industrial Machinery & Supplies & Components,Machinery
+NSC,Norfolk Southern,Industrials,1957-03-04,False,Rail Transportation,Ground Transportation
+NTRS,Northern Trust,Financials,1998-01-30,False,Asset Management & Custody Banks,Capital Markets
+NOC,Northrop Grumman,Industrials,1957-03-04,False,Aerospace & Defense,Aerospace & Defense
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,2017-10-13,False,"Hotels, Resorts & Cruise Lines","Hotels, Restaurants & Leisure"
+NRG,NRG Energy,Utilities,2010-01-29,False,Independent Power Producers & Energy Traders,Independent Power and Renewable Electricity Producers
+NUE,Nucor,Materials,1985-04-30,False,Steel,Metals & Mining
+NVDA,Nvidia,Information Technology,2001-11-30,True,Semiconductors,Semiconductors & Semiconductor Equipment
+NVR,"NVR, Inc.",Consumer Discretionary,2019-09-26,False,Homebuilding,Household Durables
+NXPI,NXP Semiconductors,Information Technology,2021-03-22,False,Semiconductors,Semiconductors & Semiconductor Equipment
+ORLY,O'Reilly Automotive,Consumer Discretionary,2009-03-27,False,Automotive Retail,Specialty Retail
+OXY,Occidental Petroleum,Energy,1957-03-04,False,Oil & Gas Exploration & Production,"Oil, Gas & Consumable Fuels"
+OKTA,"Okta, Inc.",Information Technology,2026-11-04,False,Application Software,Software
+ODFL,Old Dominion,Industrials,2019-12-09,False,Cargo Ground Transportation,Ground Transportation
+OMC,Omnicom Group,Communication Services,1997-12-31,False,Advertising,Media
+ON,ON Semiconductor,Information Technology,2022-06-21,False,Semiconductors,Semiconductors & Semiconductor Equipment
+OKE,Oneok,Energy,2010-03-15,False,Oil & Gas Storage & Transportation,"Oil, Gas & Consumable Fuels"
+ORCL,Oracle Corporation,Information Technology,1989-08-31,True,Application Software,Software
+OTIS,Otis Worldwide,Industrials,2020-04-03,False,Industrial Machinery & Supplies & Components,Machinery
+PCAR,Paccar,Industrials,1980-12-31,False,Construction Machinery & Heavy Transportation Equipment,Machinery
+PKG,Packaging Corporation of America,Materials,2017-07-26,False,Paper & Plastic Packaging Products & Materials,Containers & Packaging
+PLTR,Palantir Technologies,Information Technology,2024-09-23,False,Application Software,Software
+PANW,Palo Alto Networks,Information Technology,2023-06-20,False,Systems Software,Software
+PH,Parker Hannifin,Industrials,1985-11-30,False,Industrial Machinery & Supplies & Components,Machinery
+PAYX,Paychex,Industrials,1998-10-01,False,Human Resource & Employment Services,Professional Services
+PYPL,PayPal,Financials,2015-07-20,False,Transaction & Payment Processing Services,Financial Services
+PNR,Pentair,Industrials,2012-10-01,False,Industrial Machinery & Supplies & Components,Machinery
+PEP,PepsiCo,Consumer Staples,1957-03-04,True,Soft Drinks & Non-alcoholic Beverages,Beverages
+PFE,Pfizer,Health Care,1957-03-04,True,Pharmaceuticals,Pharmaceuticals
+PCG,PG&E Corporation,Utilities,2022-10-03,False,Multi-Utilities,Multi-Utilities
+PM,Philip Morris International,Consumer Staples,2008-03-31,True,Tobacco,Tobacco
+PSX,Phillips 66,Energy,2012-05-01,False,Oil & Gas Refining & Marketing,"Oil, Gas & Consumable Fuels"
+PNW,Pinnacle West Capital,Utilities,1999-10-04,False,Multi-Utilities,Multi-Utilities
+PNC,PNC Financial Services,Financials,1988-04-30,False,Diversified Banks,Banks
+PPG,PPG Industries,Materials,1957-03-04,False,Specialty Chemicals,Chemicals
+PPL,PPL Corporation,Utilities,2001-10-01,False,Electric Utilities,Electric Utilities
+PFG,Principal Financial Group,Financials,2002-07-22,False,Life & Health Insurance,Insurance
+PG,Procter & Gamble,Consumer Staples,1957-03-04,True,Personal Care Products,Personal Care Products
+PGR,Progressive Corporation,Financials,1997-08-04,False,Property & Casualty Insurance,Insurance
+PLD,Prologis,Real Estate,2003-07-17,False,Industrial REITs,Industrial REITs
+PRU,Prudential Financial,Financials,2002-07-22,False,Life & Health Insurance,Insurance
+PTC,PTC Inc.,Information Technology,2021-04-20,False,Application Software,Software
+PEG,Public Service Enterprise Group,Utilities,1957-03-04,False,Electric Utilities,Electric Utilities
+PSA,Public Storage,Real Estate,2005-08-19,False,Self-Storage REITs,Specialized REITs
+PHM,PulteGroup,Consumer Discretionary,1984-04-30,False,Homebuilding,Household Durables
+Q,Qnity Electronics,Information Technology,2025-11-03,False,Semiconductor Materials & Equipment,Semiconductors & Semiconductor Equipment
+QCOM,Qualcomm,Information Technology,1999-07-22,True,Semiconductors,Semiconductors & Semiconductor Equipment
+PWR,Quanta Services,Industrials,2009-07-01,False,Construction & Engineering,Construction & Engineering
+DGX,Quest Diagnostics,Health Care,2002-12-12,False,Health Care Services,Health Care Providers & Services
+RL,Ralph Lauren Corporation,Consumer Discretionary,2007-02-02,False,"Apparel, Accessories & Luxury Goods","Textiles, Apparel & Luxury Goods"
+RJF,Raymond James Financial,Financials,2017-03-20,False,Investment Banking & Brokerage,Capital Markets
+RDDT,Reddit,Communication Services,2026-08-18,False,Interactive Media & Services,Interactive Media & Services
+O,Realty Income,Real Estate,2015-04-07,False,Retail REITs,Retail REITs
+REG,Regency Centers,Real Estate,2017-03-02,False,Retail REITs,Retail REITs
+REGN,Regeneron Pharmaceuticals,Health Care,2013-05-01,False,Biotechnology,Biotechnology
+RF,Regions Financial Corporation,Financials,1998-08-28,False,Regional Banks,Banks
+RSG,Republic Services,Industrials,2008-12-05,False,Environmental & Facilities Services,Commercial Services & Supplies
+RMD,ResMed,Health Care,2017-07-26,False,Health Care Equipment,Health Care Equipment & Supplies
+RVTY,Revvity,Health Care,1985-05-31,False,Health Care Equipment,Health Care Equipment & Supplies
+HOOD,Robinhood Markets,Financials,2025-09-22,False,Investment Banking & Brokerage,Capital Markets
+RKT,Rocket Companies,Financials,2026-12-04,False,Commercial & Residential Mortgage Finance,Financial Services
+ROK,Rockwell Automation,Industrials,2000-03-12,False,Electrical Components & Equipment,Electrical Equipment
+ROL,"Rollins, Inc.",Industrials,2018-10-01,False,Environmental & Facilities Services,Commercial Services & Supplies
+ROP,Roper Technologies,Information Technology,2009-12-23,False,Electronic Equipment & Instruments,"Electronic Equipment, Instruments & Components"
+ROST,Ross Stores,Consumer Discretionary,2009-12-21,False,Apparel Retail,Specialty Retail
+RCL,Royal Caribbean Group,Consumer Discretionary,2014-12-05,False,"Hotels, Resorts & Cruise Lines","Hotels, Restaurants & Leisure"
+RTX,RTX Corporation,Industrials,1957-03-04,True,Aerospace & Defense,Aerospace & Defense
+SPGI,S&P Global,Financials,1957-03-04,False,Financial Exchanges & Data,Capital Markets
+CRM,Salesforce,Information Technology,2008-09-15,True,Application Software,Software
+SNDK,Sandisk,Information Technology,2025-11-28,False,"Technology Hardware, Storage & Peripherals","Technology Hardware, Storage & Peripherals"
+SBAC,SBA Communications,Real Estate,2017-09-01,False,Telecom Tower REITs,Specialized REITs
+SLB,Schlumberger,Energy,1957-03-04,True,Oil & Gas Equipment & Services,Energy Equipment & Services
+STX,Seagate Technology,Information Technology,2012-07-02,False,"Technology Hardware, Storage & Peripherals","Technology Hardware, Storage & Peripherals"
+SRE,Sempra,Utilities,2017-03-17,False,Multi-Utilities,Multi-Utilities
+NOW,ServiceNow,Information Technology,2019-11-21,False,Systems Software,Software
+SN,SharkNinja,Consumer Discretionary,2026-12-02,False,Household Appliances,Household Durables
+SHW,Sherwin-Williams,Materials,1964-06-30,True,Specialty Chemicals,Chemicals
+SPG,Simon Property Group,Real Estate,2002-06-26,False,Retail REITs,Retail REITs
+SKYD,Skydance,Communication Services,1994-09-30,False,Movies & Entertainment,Entertainment
+SWKS,Skyworks Solutions,Information Technology,2015-03-12,False,Semiconductors,Semiconductors & Semiconductor Equipment
+SJM,J.M. Smucker Company (The),Consumer Staples,2008-11-06,False,Packaged Foods & Meats,Food Products
+SW,Smurfit Westrock,Materials,2024-07-08,False,Paper & Plastic Packaging Products & Materials,Containers & Packaging
+SNA,Snap-on,Industrials,1982-09-30,False,Industrial Machinery & Supplies & Components,Machinery
+SOLV,Solventum,Health Care,2024-04-01,False,Health Care Technology,Health Care Technology
+SO,Southern Company,Utilities,1957-03-04,True,Electric Utilities,Electric Utilities
+LUV,Southwest Airlines,Industrials,1994-07-01,False,Passenger Airlines,Passenger Airlines
+SWK,Stanley Black & Decker,Industrials,1982-09-30,False,Industrial Machinery & Supplies & Components,Machinery
+SBUX,Starbucks,Consumer Discretionary,2000-06-07,True,Restaurants,"Hotels, Restaurants & Leisure"
+STT,State Street Corporation,Financials,2003-03-14,False,Asset Management & Custody Banks,Capital Markets
+STLD,Steel Dynamics,Materials,2022-12-22,False,Steel,Metals & Mining
+STE,Steris,Health Care,2019-12-23,False,Health Care Equipment,Health Care Equipment & Supplies
+SYK,Stryker Corporation,Health Care,2000-12-12,False,Health Care Equipment,Health Care Equipment & Supplies
+SMCI,Supermicro,Information Technology,2024-03-18,False,"Technology Hardware, Storage & Peripherals","Technology Hardware, Storage & Peripherals"
+SYF,Synchrony Financial,Financials,2015-11-18,False,Consumer Finance,Consumer Finance
+SNPS,Synopsys,Information Technology,2017-03-16,False,Application Software,Software
+SYY,Sysco,Consumer Staples,1986-12-31,False,Food Distributors,Consumer Staples Distribution & Retail
+TMUS,T-Mobile US,Communication Services,2019-07-15,False,Wireless Telecommunication Services,Wireless Telecommunication Services
+TROW,T. Rowe Price,Financials,2019-07-29,False,Asset Management & Custody Banks,Capital Markets
+TTWO,Take-Two Interactive,Communication Services,2018-03-19,False,Interactive Home Entertainment,Entertainment
+TPR,"Tapestry, Inc.",Consumer Discretionary,2004-09-01,False,"Apparel, Accessories & Luxury Goods","Textiles, Apparel & Luxury Goods"
+TRGP,Targa Resources,Energy,2022-10-12,False,Oil & Gas Storage & Transportation,"Oil, Gas & Consumable Fuels"
+TGT,Target Corporation,Consumer Staples,1976-12-31,False,Consumer Staples Merchandise Retail,Consumer Staples Distribution & Retail
+TEL,TE Connectivity,Information Technology,2011-10-17,False,Electronic Manufacturing Services,"Electronic Equipment, Instruments & Components"
+TDY,Teledyne Technologies,Information Technology,2020-06-22,False,Electronic Equipment & Instruments,"Electronic Equipment, Instruments & Components"
+TER,Teradyne,Information Technology,2020-09-21,False,Semiconductor Materials & Equipment,Semiconductors & Semiconductor Equipment
+TSLA,"Tesla, Inc.",Consumer Discretionary,2020-12-21,True,Automobile Manufacturers,Automobiles
+TXN,Texas Instruments,Information Technology,2001-03-12,True,Semiconductors,Semiconductors & Semiconductor Equipment
+TPL,Texas Pacific Land Corporation,Energy,2024-11-26,False,Oil & Gas Exploration & Production,"Oil, Gas & Consumable Fuels"
+TXT,Textron,Industrials,1978-12-31,False,Aerospace & Defense,Aerospace & Defense
+TMO,Thermo Fisher Scientific,Health Care,2004-08-03,True,Life Sciences Tools & Services,Life Sciences Tools & Services
+TJX,TJX Companies,Consumer Discretionary,1985-09-30,False,Apparel Retail,Specialty Retail
+TKO,TKO Group Holdings,Communication Services,2025-03-24,False,Movies & Entertainment,Entertainment
+TSCO,Tractor Supply,Consumer Discretionary,2014-01-24,False,Other Specialty Retail,Specialty Retail
+TT,Trane Technologies,Industrials,2010-11-17,False,Building Products,Building Products
+TDG,TransDigm Group,Industrials,2016-06-03,False,Aerospace & Defense,Aerospace & Defense
+TRV,Travelers Companies (The),Financials,2002-08-21,False,Property & Casualty Insurance,Insurance
+TRMB,Trimble Inc.,Information Technology,2021-01-21,False,Application Software,Software
+TFC,Truist Financial,Financials,1997-12-04,False,Diversified Banks,Banks
+TWLO,Twilio,Information Technology,2026-10-06,False,Systems Software,Software
+TYL,Tyler Technologies,Information Technology,2020-06-22,False,Application Software,Software
+TSN,Tyson Foods,Consumer Staples,2005-08-10,False,Packaged Foods & Meats,Food Products
+USB,U.S. Bancorp,Financials,1999-11-01,False,Diversified Banks,Banks
+UBER,Uber,Industrials,2023-12-18,False,Passenger Ground Transportation,Ground Transportation
+UDR,"UDR, Inc.",Real Estate,2016-03-07,False,Multi-Family Residential REITs,Residential REITs
+ULTA,Ulta Beauty,Consumer Discretionary,2016-04-18,False,Other Specialty Retail,Specialty Retail
+UNP,Union Pacific Corporation,Industrials,1957-03-04,False,Rail Transportation,Ground Transportation
+UAL,United Airlines Holdings,Industrials,2015-09-03,False,Passenger Airlines,Passenger Airlines
+UPS,United Parcel Service,Industrials,2002-07-22,True,Air Freight & Logistics,Air Freight & Logistics
+URI,United Rentals,Industrials,2014-09-20,False,Trading Companies & Distributors,Trading Companies & Distributors
+UNH,UnitedHealth Group,Health Care,1994-07-01,True,Managed Health Care,Health Care Providers & Services
+UHS,Universal Health Services,Health Care,2014-09-20,False,Health Care Facilities,Health Care Providers & Services
+VLO,Valero Energy,Energy,2002-12-20,False,Oil & Gas Refining & Marketing,"Oil, Gas & Consumable Fuels"
+VEEV,Veeva Systems,Health Care,2026-05-07,False,Health Care Technology,Health Care Technology
+VTR,Ventas,Real Estate,2009-03-04,False,Health Care REITs,Health Care REITs
+VLTO,Veralto,Industrials,2023-10-02,False,Environmental & Facilities Services,Commercial Services & Supplies
+VRSN,Verisign,Information Technology,2006-02-01,False,Internet Services & Infrastructure,IT Services
+VRSK,Verisk Analytics,Industrials,2015-10-08,False,Research & Consulting Services,Professional Services
+VZ,Verizon,Communication Services,1983-11-30,False,Integrated Telecommunication Services,Diversified Telecommunication Services
+VRTX,Vertex Pharmaceuticals,Health Care,2013-09-23,False,Biotechnology,Biotechnology
+VRT,Vertiv,Industrials,2026-03-23,False,Electrical Components & Equipment,Electrical Equipment
+VTRS,Viatris,Health Care,2004-04-23,False,Pharmaceuticals,Pharmaceuticals
+VICI,Vici Properties,Real Estate,2022-06-08,False,Hotel & Resort REITs,Hotel & Resort REITs
+V,Visa Inc.,Financials,2009-12-21,False,Transaction & Payment Processing Services,Financial Services
+VST,Vistra Corp.,Utilities,2024-05-08,False,Electric Utilities,Electric Utilities
+VMRK,Vivmark Residential,Real Estate,2001-12-03,False,Multi-Family Residential REITs,Residential REITs
+VMC,Vulcan Materials Company,Materials,1999-06-30,False,Construction Materials,Construction Materials
+VYLR,Vylor,Consumer Staples,2026-10-01,False,Agricultural Products & Services,Food Products
+WRB,W. R. Berkley Corporation,Financials,2019-12-05,False,Property & Casualty Insurance,Insurance
+GWW,W. W. Grainger,Industrials,1981-06-30,False,Industrial Machinery & Supplies & Components,Machinery
+WAB,Wabtec,Industrials,2019-02-27,False,Construction Machinery & Heavy Transportation Equipment,Machinery
+WMT,Walmart,Consumer Staples,1982-08-31,True,Consumer Staples Merchandise Retail,Consumer Staples Distribution & Retail
+DIS,Walt Disney Company (The),Communication Services,1976-06-30,False,Movies & Entertainment,Entertainment
+WM,Waste Management,Industrials,1998-08-31,False,Environmental & Facilities Services,Commercial Services & Supplies
+WAT,Waters Corporation,Health Care,2002-01-02,False,Life Sciences Tools & Services,Life Sciences Tools & Services
+WEC,WEC Energy Group,Utilities,2008-10-31,False,Electric Utilities,Electric Utilities
+WFC,Wells Fargo,Financials,1976-06-30,True,Diversified Banks,Banks
+WELL,Welltower,Real Estate,2009-01-30,False,Health Care REITs,Health Care REITs
+WST,West Pharmaceutical Services,Health Care,2020-05-22,False,Health Care Supplies,Health Care Equipment & Supplies
+WDC,Western Digital,Information Technology,2009-07-01,False,"Technology Hardware, Storage & Peripherals","Technology Hardware, Storage & Peripherals"
+WY,Weyerhaeuser,Real Estate,1979-10-01,False,Timber REITs,Specialized REITs
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,2025-03-24,False,Homefurnishing Retail,Specialty Retail
+WMB,Williams Companies,Energy,1975-03-31,False,Oil & Gas Storage & Transportation,"Oil, Gas & Consumable Fuels"
+WTW,Willis Towers Watson,Financials,2016-01-05,False,Insurance Brokers,Insurance
+WDAY,"Workday, Inc.",Information Technology,2024-12-23,False,Application Software,Software
+WYNN,Wynn Resorts,Consumer Discretionary,2008-11-14,False,Casinos & Gaming,"Hotels, Restaurants & Leisure"
+XEL,Xcel Energy,Utilities,1957-03-04,False,Multi-Utilities,Multi-Utilities
+XYL,Xylem Inc.,Industrials,2011-11-01,False,Industrial Machinery & Supplies & Components,Machinery
+YUM,Yum! Brands,Consumer Discretionary,1997-10-06,False,Restaurants,"Hotels, Restaurants & Leisure"
+ZBRA,Zebra Technologies,Information Technology,2019-12-23,False,Electronic Equipment & Instruments,"Electronic Equipment, Instruments & Components"
+ZBH,Zimmer Biomet,Health Care,2001-08-07,False,Health Care Equipment,Health Care Equipment & Supplies
+ZTS,Zoetis,Health Care,2013-06-21,False,Pharmaceuticals,Pharmaceuticals
