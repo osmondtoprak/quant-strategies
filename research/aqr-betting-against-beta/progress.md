@@ -1,6 +1,6 @@
 - [x] Rules, branch and source snapshot
 - [x] Read paper and inspect repo code
-- [ ] Check eligibility, identity and coverage
-- [ ] Freeze protocol and test both universes
-- [ ] Verify monthly exposure, attribution and gate
-- [ ] Append journal and prepare PR
+- [x] Check eligibility, identifier limitations and coverage
+- [x] Freeze protocol and test both universes
+- [x] Verify monthly exposure, attribution and gate
+- [x] Append journal and prepare PR

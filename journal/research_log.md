@@ -7,3 +7,13 @@ Branch `research/aqr-tsmom-2026-12-12`. Read AGENTS.md and research/RESEARCH.md.
 See [line audit and changes](../research/aqr-tsmom/AUDIT.md), [input hashes](../research/aqr-tsmom/inputs.csv), [test rules](../research/aqr-tsmom/protocol.md), [results](../research/aqr-tsmom/README.md), [desk tests](../research/aqr-tsmom/desk.csv), [factor tests](../research/aqr-tsmom/factor.csv) and both sets of daily, monthly, target and yearly CSVs in that directory. The four neighbors, class omissions, doubled costs and extra delay passed their screens. Five grid cases lost money in both portfolios. Stopped before any locked fetch. No orders. All statistics in the verdict are pre-lock where available.
 
 AQR-TSMOM | DIES | SHARPE ALL / LOCKED N/A / N/A (pre-lock 0.42) | MAX DD -26.26% | T-STAT 2.54 | 5 short-lookback losses | NEXT TEST common ETF history
+
+## 2026-12-12 · Betting against beta · Run 2
+
+Branch `research/aqr-betting-against-beta-2026-12-12` builds on the unmerged Run 1 branch to preserve the rules and journal. Read AGENTS.md and RESEARCH.md. Copied source, reviewed pp. 6, 8–9 and froze [protocol](../research/aqr-betting-against-beta/protocol.md) at 021d6ae before performance calculations.
+
+[Audit and corrections](../research/aqr-betting-against-beta/AUDIT.md) · [Coverage](../research/aqr-betting-against-beta/coverage.csv) · [Summary](../research/aqr-betting-against-beta/summary.csv) · [Monthly betas](../research/aqr-betting-against-beta/monthly.csv) · [Supplement](../research/aqr-betting-against-beta/supplement.csv) · [Attribution and verdict](../research/aqr-betting-against-beta/README.md).
+
+Corrected RF filename collision before analysis. Five names without pre-lock data were retried and excluded. Ran repo stocks first and the static S&P directory second. Both factors lost after costs and broke the exposure limit. Verified daily reconciliation, slope estimates, formation targets and worst-month contributions. Actual survivorship inflation cannot be identified from the available sources. Admission timing sensitivity reported separately. Holdout untouched, no orders.
+
+AQR-BAB | DIES | SHARPE ALL / LOCKED N/A / N/A (65 pre-lock -0.19) | MAX DD -53.98% | T-STAT -0.57 | losses and beta breaches | NEXT TEST daily beta hedge

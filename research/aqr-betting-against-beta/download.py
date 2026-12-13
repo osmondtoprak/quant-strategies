@@ -17,9 +17,15 @@ if not (D/'directory.csv').exists():
     assert t.repo.sum()==65 and t.ticker.is_unique
     t.to_csv(D/'directory.csv',index=False)
 t=pd.read_csv(D/'directory.csv')
-shutil.copyfile('research/aqr-tsmom/local/rf.csv',L/'rf.csv')
+prior=Path('research/aqr-tsmom/local/rf.csv')
+if prior.exists():
+    shutil.copyfile(prior,L/'cash_rate.csv')
+else:
+    rate=pd.read_csv('https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=1992-12-01&coed=2024-12-11',index_col=0,parse_dates=True)
+    assert rate.index.max()==pd.Timestamp('2024-12-11')
+    rate.to_csv(L/'cash_rate.csv')
 def fetch(s):
-    path=L/f'{s}.csv'
+    path=L/f'stock_{s}.csv' if s=='RF' else L/f'{s}.csv'
     if path.exists(): return
     try:
         a=yf.Ticker(s).history(start='2002-01-01',end='2024-12-12',auto_adjust=True,actions=False)
@@ -33,4 +39,4 @@ def fetch(s):
 fetch('SPY')
 with ThreadPoolExecutor(4) as pool:
     list(pool.map(fetch,t.sort_values('repo',ascending=False).ticker))
-print('Unavailable:',[s for s in t.ticker if not (L/f'{s}.csv').exists()])
+print('Unavailable:',[s for s in t.ticker if not (L/('stock_RF.csv' if s=='RF' else f'{s}.csv')).exists()])
