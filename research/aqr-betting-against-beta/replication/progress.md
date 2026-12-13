@@ -1,7 +1,7 @@
 - [x] Read desk rules and copy original strategy
-- [ ] Verify source rules, market data boundary and current membership
-- [ ] Identify usable historical controls and missing delisting outcomes
-- [ ] Freeze independent replication, attack tests and holdout conditions
+- [x] Verify source rules, market data boundary and current membership
+- [x] Identify usable historical controls and missing delisting outcomes
+- [x] Freeze independent replication, attack tests and holdout conditions
 - [ ] Replay repo 65 followed by current S&P 500 and reconcile monthly legs
 - [ ] Quantify membership selection, explain worst month and verify the gate
 - [ ] Publish research and journal for independent review
