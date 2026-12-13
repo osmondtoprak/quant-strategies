@@ -1,6 +1,6 @@
 - [x] Read rules, branch and snapshot source
 - [x] Review primary paper and shared helpers
-- [ ] Validate daily inputs
-- [ ] Rebuild and audit
-- [ ] Test attacks and apply holdout gate
-- [ ] Journal, checks and PR
+- [x] Validate daily inputs
+- [x] Rebuild and audit
+- [x] Test attacks and apply holdout gate
+- [x] Journal, checks and PR preparation
