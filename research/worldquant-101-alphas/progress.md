@@ -3,4 +3,4 @@
 - [x] Freeze screen and execution definitions
 - [x] Screen repo, then S&P
 - [x] Freeze weights, attack and open holdout once
-- [ ] Verify and journal
+- [x] Verify and journal

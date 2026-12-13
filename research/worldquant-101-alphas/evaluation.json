@@ -1,0 +1,30 @@
+{
+  "freeze_sha256": "6573d0d93c19cb1b155c1ed02796072c623a6750abf77c8afe3616fe62ebd0a0",
+  "opened_utc": "2026-12-13T03:18:46.088507+00:00",
+  "evaluated_utc": "2026-12-13T03:19:21.922232+00:00",
+  "coverage_sha256": "e364ecc33a0eeac7d08b84be87eac661b1252f373565c5c69c3c7a9d9cb0d7d5",
+  "portfolios": {
+    "repo65": {
+      "dev_prefix_max_error": 4.440892098500626e-16,
+      "first_target_matches": true,
+      "locked_days": 501,
+      "symbols": 65,
+      "ids": [
+        "54"
+      ]
+    },
+    "sp500": {
+      "dev_prefix_max_error": 4.440892098500626e-16,
+      "first_target_matches": true,
+      "locked_days": 501,
+      "symbols": 503,
+      "ids": [
+        "35",
+        "34",
+        "24"
+      ]
+    }
+  },
+  "completed_utc": "2026-12-13T03:19:24.340205+00:00",
+  "results_sha256": "961204b6ca1d34b750a64a8c53d2963c29c58d1481f1c759622d7663b40f668e"
+}

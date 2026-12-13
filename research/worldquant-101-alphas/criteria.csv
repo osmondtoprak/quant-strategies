@@ -1,0 +1,19 @@
+universe,test,actual,threshold,passed
+repo65,t above 2,-19.24727014686286,2.0,False
+repo65,locked return,-0.6229876601717854,0.0,False
+repo65,development at doubled costs,-0.9999816977262289,0.0,False
+repo65,full at doubled costs,-0.9999972046755741,0.0,False
+repo65,locked at doubled costs,-0.8471660093565837,0.0,False
+repo65,tail_8 Sharpe,-4.909930084642637,-2.6033594900031316,False
+repo65,tail_9 Sharpe,-4.909930084642637,-2.6033594900031316,False
+repo65,tail_11 Sharpe,-5.429809877386168,-2.6033594900031316,False
+repo65,tail_12 Sharpe,-5.429809877386168,-2.6033594900031316,False
+sp500,t above 2,-17.973808465533274,2.0,False
+sp500,locked return,-0.4346860835058973,0.0,False
+sp500,development at doubled costs,-0.9996828290856853,0.0,False
+sp500,full at doubled costs,-0.9999122733059874,0.0,False
+sp500,locked at doubled costs,-0.7232822771908816,0.0,False
+sp500,tail_8 Sharpe,-4.456075458315389,-2.2600530365039804,False
+sp500,tail_9 Sharpe,-4.538185021864338,-2.2600530365039804,False
+sp500,tail_11 Sharpe,-4.58660605513654,-2.2600530365039804,False
+sp500,tail_12 Sharpe,-4.53964147694158,-2.2600530365039804,False
