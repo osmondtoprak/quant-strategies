@@ -1,0 +1,59 @@
+line,original,paper_bookmark_or_scope,action,basis
+1,"""""""AQR time series momentum (Moskowitz, Ooi, Pedersen 2012) on ETF stand-ins for futures.","A, B, E, I–L",Partial,Original header omits the cash adjustment. Keep ETF substitution explicit.
+2,,Formatting,None,Blank line
+3,"Each month: long the instruments whose past 12-month return is positive, short the others, every one sized to","A, B, E, I–L",Partial,Original header omits the cash adjustment. Keep ETF substitution explicit.
+4,"40% annualised volatility, equal-weighted across instruments.","A, B, E, I–L",Partial,Original header omits the cash adjustment. Keep ETF substitution explicit.
+5,"""""""","A, B, E, I–L",Partial,Original header omits the cash adjustment. Keep ETF substitution explicit.
+6,import sys,Implementation,Replace,"Local imports and shared dependencies give way to independent data, signal and ledger code."
+7,from pathlib import Path,Implementation,Replace,"Local imports and shared dependencies give way to independent data, signal and ledger code."
+8,,Formatting,None,Blank line
+9,"sys.path.insert(0, str(Path(__file__).resolve().parents[1]))",Implementation,Replace,"Local imports and shared dependencies give way to independent data, signal and ledger code."
+10,,Formatting,None,Blank line
+11,import numpy as np,Implementation,Replace,"Local imports and shared dependencies give way to independent data, signal and ledger code."
+12,import pandas as pd,Implementation,Replace,"Local imports and shared dependencies give way to independent data, signal and ledger code."
+13,,Formatting,None,Blank line
+14,"from _lib import bt, cli, data",Implementation,Replace,"Local imports and shared dependencies give way to independent data, signal and ledger code."
+15,from _lib.universes import TREND_ETFS,A,Proxy,"Repo uses 16 US-listed funds. Futures cross rates, foreign government bonds and contract rolls cannot be duplicated."
+16,,Formatting,None,Blank line
+17,"SLUG = ""aqr-tsmom""",Implementation,Keep,Strategy identifier only.
+18,,Formatting,None,Blank line
+19,,Formatting,None,Blank line
+20,"def weights(px, rets, dates, lookback, target, max_lev):","J, K",Change,Parameterize the target and eliminate the arbitrary single-asset leverage clip.
+21,"    vol = bt.ewm_vol(rets).reindex(dates, method=""pad"")          # EWMA vol, centre of mass 60 days","C, D",Keep with new inputs,Use daily excess data through formation. Explicit weights decay by 60/61 and sum to one over observed history. Multiply population variance by 261. Minimum of 60 returns is a startup choice.
+22,"    sig = np.sign(bt.lookback_return(px, dates, lookback))","B, E, F, G, I, K",Correct,"Compound daily excess between actual trading month ends, avoiding anniversary-date padding. Strict signs with zero flat."
+23,    size = (target / vol).clip(upper=max_lev),"J, K",Correct,Remove the 10x cap for the theoretical factor. Apply the desk limit to gross portfolio targets separately.
+24,    w = sig * size,"E, K",Keep,Sign multiplies inverse-risk size.
+25,"    n = w.notna().sum(axis=1).replace(0, np.nan)",L,Keep,Average only across instruments with a complete signal and valid volatility.
+26,"    return w.div(n, axis=0)                                       # 1/S_t over instruments available at t",L,Keep,Average only across instruments with a complete signal and valid volatility.
+27,,Formatting,None,Blank line
+28,,Formatting,None,Blank line
+29,def main():,Implementation,Replace,Runner for independent replay.
+30,"    p = cli.parser(__doc__, ""2009-01-01"", TREND_ETFS)","A, H",Change,Do not drop pre-2009 ETF history. Keep the paper sample period distinct from proxy history.
+31,"    p.add_argument(""--lookback"", type=int, default=12, help=""look-back in months (paper: 12)"")",I,Keep,Use 12-month baseline with explicit attack grid.
+32,"    p.add_argument(""--target-vol"", type=float, default=0.40, help=""per-instrument vol target (paper: 0.40)"")",J,Keep,40% is the risk of a single leg before aggregation.
+33,"    p.add_argument(""--max-lev"", type=float, default=10.0, help=""cap on 40%%/vol per instrument (our guard)"")",J,Remove,The paper formula has no such instrument ceiling.
+34,    args = p.parse_args(),Implementation,Change,Freeze parameters in source and use the complete proxy universe.
+35,    tick = cli.tickers(args),Implementation,Change,Freeze parameters in source and use the complete proxy universe.
+36,    start = pd.Timestamp(args.start),Implementation,Change,Freeze parameters in source and use the complete proxy universe.
+37,"    px = data.prices(tick, (start - pd.DateOffset(months=30)).strftime(""%Y-%m-%d""))","A, H",Correct,"Bound the end date and use frozen inputs rather than a live, open-ended call. Verify the input hashes."
+38,    rets = px.pct_change(),B,Correct,Use adjusted total return less prior available Treasury accrual. A bill-yield approximation for ETF excess returns.
+39,"    dates = bt.rebalance_dates(px.index, start)","E, F, G",Correct,Only completed formation months. Entry one session later.
+40,"    W = weights(px, rets, dates, args.lookback, args.target_vol, args.max_lev)","E, I–L",Change,Use the rebuilt direction and sizing functions. The matched and cash-funded cases share targets.
+41,"    ret, to = bt.run_weights(rets, W, args.cost_bps)","F, G, K plus desk",Correct,"Resolve trades at post-cost NAV and allow holdings to drift. Include initial and terminal trades, absolute reversal and delayed fills."
+42,"    ew = bt.run_weights(rets, pd.DataFrame(1.0, index=dates, columns=px.columns).div(px.notna().sum(axis=1).reindex(dates, method=""pad""), axis=0), args.cost_bps)",Outside this test,Remove,Repo long-only comparison has pre-listing exposure and uses equal dollars. The article also studies a volatility-scaled long factor.
+43,"    print(f""{len(px.columns)} instruments, {args.lookback}-month signal, vol target {args.target_vol:.0%}, cost {args.cost_bps:g} bps\n"")",Implementation,Change,"Publish full diagnostics with consistent annualization, daily drawdowns including initial capital and monthly mean t, distinct from paper regression alpha."
+44,"    bt.show({""AQR TSMOM (ETF proxies)"": (ret, to), ""equal-weight long-only"": ew},",Implementation,Change,"Publish full diagnostics with consistent annualization, daily drawdowns including initial capital and monthly mean t, distinct from paper regression alpha."
+45,"            [""ETFs replace the paper's 58 futures; returns are total returns, not excess returns over cash""])",Implementation,Change,"Publish full diagnostics with consistent annualization, daily drawdowns including initial capital and monthly mean t, distinct from paper regression alpha."
+46,,Formatting,None,Blank line
+47,    today = px.index[-1:],Outside this test,Remove,Latest-day position export would use data outside the permitted development window. Use completed historical formation targets only.
+48,"    wt = weights(px, rets, today, args.lookback, args.target_vol, args.max_lev).iloc[0]",Outside this test,Remove,Latest-day position export would use data outside the permitted development window. Use completed historical formation targets only.
+49,    vol = bt.ewm_vol(rets).iloc[-1],Outside this test,Remove,Latest-day position export would use data outside the permitted development window. Use completed historical formation targets only.
+50,"    pos = pd.DataFrame({""weight"": wt, ""signal"": np.sign(bt.lookback_return(px, today, args.lookback).iloc[0]),",Outside this test,Remove,Latest-day position export would use data outside the permitted development window. Use completed historical formation targets only.
+51,"                        ""ex_ante_vol"": vol, ""last_close"": px.iloc[-1]}).dropna(subset=[""weight""])",Outside this test,Remove,Latest-day position export would use data outside the permitted development window. Use completed historical formation targets only.
+52,"    print(f""\npositions as of {today[0].date()} (weight = share of capital; negative = short)"")",Outside this test,Remove,Latest-day position export would use data outside the permitted development window. Use completed historical formation targets only.
+53,"    print(pos.sort_values(""weight"").round(4).to_string())",Outside this test,Remove,Latest-day position export would use data outside the permitted development window. Use completed historical formation targets only.
+54,"    bt.save_positions(SLUG, pos)",Outside this test,Remove,Latest-day position export would use data outside the permitted development window. Use completed historical formation targets only.
+55,,Formatting,None,Blank line
+56,,Formatting,None,Blank line
+57,"if __name__ == ""__main__"":",Implementation,Keep,Script entry point.
+58,    main(),Implementation,Keep,Script entry point.
