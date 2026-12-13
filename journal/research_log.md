@@ -25,3 +25,11 @@ Branch `research/avellaneda-lee-stat-arb-2026-12-12` follows unmerged Run 2. Rea
 Ran daily sector ETF and PCA signals with separate ETF and SPY hedge trading. Tested both windows, all opening bands and both cost levels. [Full grid](../research/avellaneda-lee-stat-arb/summary.csv) · [daily results](../research/avellaneda-lee-stat-arb/daily_grid.csv) · [stress months](../research/avellaneda-lee-stat-arb/crisis.csv) · [report](../research/avellaneda-lee-stat-arb/README.md). Reconciled cash, trade durations, hedge turnover, strict thresholds, sampled OU fits and portfolio statistics. PCA led at the next close. Sector ETFs led on same-close fills. Both failed throughout the grid. No locked market data accessed. No live orders.
 
 AVELLANEDA-LEE | DIES | SHARPE ALL / LOCKED N/A / N/A (PCA pre-lock -0.88) | MAX DD -39.72% | T-STAT -4.24 | all 24 lost | NEXT TEST lower turnover
+
+## 2026-12-12 · Run 1 repeated · AQR time series momentum
+
+Read AGENTS.md and research/RESEARCH.md again. Branch `research/aqr-tsmom-replication-2026-12-12` is based on Run 3. Kept the same terminal boundary and study specification. Re-copied the upstream strategy, verified the paper and original data hashes, and rebuilt the result using independent calculations. [Line check](../research/aqr-tsmom/replication/line_audit.csv) · [reconciliation](../research/aqr-tsmom/replication/validation.csv) · [year results](../research/aqr-tsmom/replication/calendar_years.csv) · [original attack cases](../research/aqr-tsmom/replication/requested.csv) · [interactions](../research/aqr-tsmom/replication/all_cases.csv) · [report](../research/aqr-tsmom/replication/README.md).
+
+The original output reproduced. Cross-checked actual ETF drift and cash financing, verified signal timing and compared the common ETF sample. This replication was conducted with prior knowledge of the first run. The same short-horizon tests failed and the holdout stayed sealed. No orders.
+
+AQR-TSMOM | DIES | SHARPE ALL / LOCKED N/A / N/A (pre-lock 0.42) | MAX DD -26.26% | T-STAT 2.54 | 5 short-window losses | NEXT TEST independent ETF universe

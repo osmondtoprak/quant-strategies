@@ -1,0 +1,9 @@
+sample,sizing,cases,positive,lost
+common,desk,300,147,153
+common,factor,300,153,147
+funded,desk,300,198,102
+funded,factor,300,173,127
+matched,desk,300,198,102
+matched,factor,300,173,127
+same_close,desk,1,1,0
+same_close,factor,1,1,0
