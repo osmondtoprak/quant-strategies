@@ -1,6 +1,6 @@
 - [x] Read rules and snapshot source
-- [ ] Audit Appendix A and pre-lock inputs
-- [ ] Freeze screen and execution definitions
-- [ ] Screen repo, then S&P
-- [ ] Freeze weights, attack and open holdout once
+- [x] Audit Appendix A and pre-lock inputs
+- [x] Freeze screen and execution definitions
+- [x] Screen repo, then S&P
+- [x] Freeze weights, attack and open holdout once
 - [ ] Verify and journal

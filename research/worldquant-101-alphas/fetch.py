@@ -1,7 +1,8 @@
 from pathlib import Path
 import pandas as pd
 import yfinance as yf
-import time,sys
+import time
+from datetime import datetime,timezone
 from concurrent.futures import ThreadPoolExecutor
 D=Path(__file__).resolve().parent
 L=D/'local'
@@ -23,8 +24,9 @@ def fetch(locked=False):
     tickers=members.sort_values('repo',ascending=False).index.tolist()
     if locked:
         assert (D/'frozen.json').exists()
-        with (L/'opened').open('x') as f: f.write('one terminal evaluation\n')
-        tickers=[s for s in tickers if (L/'dev'/f'{s}.pkl').exists()]
+        assert not (L/'evaluated').exists() and not (D/'terminal_metrics.csv').exists()
+        assert not any(folder.glob('*.pkl'))
+        with (L/'opened').open('x') as f: f.write(datetime.now(timezone.utc).isoformat())
     def one(s):
         path=folder/f'{s}.pkl'
         if path.exists():return
@@ -36,7 +38,12 @@ def fetch(locked=False):
             a[['Open','High','Low','Close','Adj Close','Volume']].to_pickle(path)
         except Exception as exc: print(s,str(exc)[:100],flush=True)
         time.sleep(.2)
-    with ThreadPoolExecutor(5) as pool:
-        list(pool.map(one,tickers))
+    pending=tickers
+    for attempt in range(4 if locked else 1):
+        if attempt:time.sleep(2**attempt)
+        with ThreadPoolExecutor(5) as pool:
+            list(pool.map(one,pending))
+        pending=[s for s in pending if not (folder/f'{s}.pkl').exists()]
+        if not pending:break
     print('No bars:',[s for s in tickers if not (folder/f'{s}.pkl').exists()],flush=True)
 if __name__=='__main__':fetch()

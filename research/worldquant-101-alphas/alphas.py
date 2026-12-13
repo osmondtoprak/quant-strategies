@@ -1,17 +1,5 @@
-"""101 Formulaic Alphas (Kakushadze, arXiv:1601.00991): a small expression engine plus the paper's operators.
+"""Research copy of the Appendix A parser. See protocol.md for operator conventions."""
 
-The formulas in _formulas.py are the paper's Appendix A.1 text. They are parsed here by a tiny
-recursive-descent parser into calls to the operators of Appendix A.2, so nothing is retyped by hand.
-
-Data frames are dates x tickers. Operator choices where the paper leaves room (all documented in SKILL.md):
-  * ts_rank returns rank / d, in (0, 1], so it can be compared with rank() as several alphas do
-  * ts_argmax / ts_argmin return the position inside the window, 1 = oldest day, d = today
-  * adv{d} = mean daily share volume over d days. The paper says "dollar volume", but then alphas such as #7
-    compare adv20 with volume and become constant; --adv-dollars switches to the literal dollar definition
-  * non-integer windows are floored, as the paper says
-  * correlation over a full window with zero variance (undefined) is set to 0; incomplete windows stay NaN
-  * min(x, d) / max(x, d) with a number as second argument are ts_min / ts_max, otherwise element-wise
-"""
 import math
 import re
 from numpy.lib.stride_tricks import sliding_window_view
@@ -20,12 +8,6 @@ import numpy as np
 import pandas as pd
 
 from _formulas import FORMULAS
-
-SECTOR_LEVEL = "indclass.sector"
-NEEDS_DATA = {"cap": "market cap (not in free daily data)",
-              "indclass.industry": "industry classification (GICS industry) not available",
-              "indclass.subindustry": "sub-industry classification (GICS sub-industry) not available"}
-
 
 class Skip(Exception):
     pass
@@ -81,10 +63,25 @@ def rank(x): return x.rank(axis=1, pct=True)
 def delay(x, d): return x.shift(_d(d))
 def delta(x, d): return x - x.shift(_d(d))
 def correlation(x, y, d):
-    d = _d(d)
-    c = _clean(x.rolling(d).corr(y))
-    full = (x.notna() & y.notna()).astype(float).rolling(d).sum() == d
-    return c.mask(full & c.isna(), 0.0)  # full window but no variance: correlation set to 0
+    # Compute from centered windows. Restrict the temporary working set for long horizons.
+    n=_d(d)
+    a,b=x.to_numpy(),y.to_numpy()
+    out=np.full(a.shape,np.nan)
+    if len(a)>=n:
+        xw=sliding_window_view(a,n,axis=0)
+        yw=sliding_window_view(b,n,axis=0)
+        step=max(1,1000000//(a.shape[1]*n))
+        for j in range(0,len(xw),step):
+            u,v=xw[j:j+step],yw[j:j+step]
+            zero=(np.ptp(u,axis=2)==0)|(np.ptp(v,axis=2)==0)
+            u=u-u.mean(2,keepdims=True)
+            v=v-v.mean(2,keepdims=True)
+            den=np.sqrt(np.einsum('ijk,ijk->ij',u,u)*np.einsum('ijk,ijk->ij',v,v))
+            with np.errstate(divide='ignore',invalid='ignore'):
+                piece=np.einsum('ijk,ijk->ij',u,v)/den
+            piece[zero&np.isfinite(den)]=0
+            out[j+n-1:j+n-1+len(u)]=piece.clip(-1,1)
+    return pd.DataFrame(out,index=x.index,columns=x.columns)
 
 
 def covariance(x, y, d): return x.rolling(_d(d)).cov(y)
@@ -94,7 +91,7 @@ def ts_min(x, d): return x.rolling(_d(d)).min()
 def ts_max(x, d): return x.rolling(_d(d)).max()
 def _sum(x, d): return x.rolling(_d(d)).sum()
 def stddev(x, d): return x.rolling(_d(d)).std()
-def product(x, d): return x.rolling(_d(d)).apply(np.prod, raw=True)
+def product(x, d): return _ts_apply(x,d,lambda w,k: np.prod(w,axis=-1))
 
 
 def decay_linear(x, d):
@@ -116,9 +113,12 @@ def _ts_apply(x, d, fn):
     w, a = _windows(x, d)
     out = np.full(a.shape, np.nan)
     if w is not None:
-        r = fn(w, d).astype(float)
-        r[np.isnan(w).any(-1)] = np.nan
-        out[d - 1:] = r
+        step=max(1,1000000//(d*a.shape[1]))
+        for j in range(0,len(w),step):
+            tile=w[j:j+step]
+            r=fn(tile,d).astype(float)
+            r[np.isnan(tile).any(-1)]=np.nan
+            out[j+d-1:j+d-1+len(tile)]=r
     return pd.DataFrame(out, index=x.index, columns=x.columns)
 
 
@@ -146,14 +146,10 @@ def _max(x, y):
 
 
 def indneutralize(x, g):
-    if g is None:
-        raise Skip("no group data")
-    out = x.copy()
-    labels = pd.Series({c: g.get(c, "UNK") for c in x.columns})
-    for lab, cols in labels.groupby(labels):
-        cols = list(cols.index)
-        out[cols] = x[cols].sub(x[cols].mean(axis=1), axis=0)
-    return out
+    labels=g.reindex(x.columns)
+    if labels.isna().any():
+        raise ValueError("incomplete group map")
+    return x-x.T.groupby(labels,sort=False).transform('mean').T
 
 
 FUNCS = {"abs": _abs, "log": _log, "sign": _sign, "rank": rank, "delay": delay, "delta": delta,
@@ -290,33 +286,19 @@ def compile_alpha(n):
     return code, p.names
 
 
-def plan(n, have_vwap, have_sector):
-    """(code, names, reason): reason is None if the alpha can run with the data on hand."""
-    code, names = compile_alpha(n)
-    for nm in names:
-        if nm in NEEDS_DATA:
-            return code, names, NEEDS_DATA[nm]
-    if SECTOR_LEVEL in names and not have_sector:
-        return code, names, "needs a sector map for the universe"
-    if "vwap" in names and not have_vwap:
-        return code, names, "needs vwap, which free daily data does not have (use --vwap-proxy)"
-    return code, names, None
-
-
-def evaluate(n, data, sector=None, vwap=None, adv_dollars=False):
-    """Run alpha n. data: dict of DataFrames open/high/low/close/volume. Returns DataFrame or raises Skip."""
-    code, names, why = plan(n, vwap is not None, sector is not None)
-    if why:
-        raise Skip(why)
-    V = {k: data[k] for k in ("open", "high", "low", "close", "volume")}
-    V["returns"] = data["close"].pct_change()
-    if vwap is not None:
-        V["vwap"] = vwap
-    V[SECTOR_LEVEL] = sector
-    for nm in names:
-        m = re.fullmatch(r"adv(\d+)", nm)
-        if m:
-            base = data["close"] * data["volume"] if adv_dollars else data["volume"]
-            V[nm] = base.rolling(int(m.group(1))).mean()
-    env = {"F": FUNCS, "V": V, **OPS}
-    return _clean(eval(code, env))
+def evaluate(n, data, labels, vwap=None):
+    code, names=compile_alpha(n)
+    if 'vwap' in names and vwap is None:
+        raise Skip('VWAP input unavailable')
+    variables={k:data[k] for k in names if k in data}
+    for key in names:
+        if key.startswith('indclass.'):
+            variables[key]=labels[key.split('.')[1]]
+        if key=='vwap':
+            variables[key]=vwap
+        if re.fullmatch(r'adv[0-9]+',key):
+            variables[key]=data['dollars'].rolling(int(key[3:])).mean()
+    assert not names-set(variables)
+    env={'__builtins__':{}, 'F':FUNCS,'V':variables,**OPS}
+    with np.errstate(divide='ignore',invalid='ignore',over='ignore'):
+        return _clean(eval(code,env))
