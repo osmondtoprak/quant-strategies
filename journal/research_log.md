@@ -17,3 +17,11 @@ Branch `research/aqr-betting-against-beta-2026-12-12` builds on the unmerged Run
 Corrected RF filename collision before analysis. Five names without pre-lock data were retried and excluded. Ran repo stocks first and the static S&P directory second. Both factors lost after costs and broke the exposure limit. Verified daily reconciliation, slope estimates, formation targets and worst-month contributions. Actual survivorship inflation cannot be identified from the available sources. Admission timing sensitivity reported separately. Holdout untouched, no orders.
 
 AQR-BAB | DIES | SHARPE ALL / LOCKED N/A / N/A (65 pre-lock -0.19) | MAX DD -53.98% | T-STAT -0.57 | losses and beta breaches | NEXT TEST daily beta hedge
+
+## 2026-12-12 · Avellaneda–Lee statistical arbitrage · Run 3
+
+Branch `research/avellaneda-lee-stat-arb-2026-12-12` follows unmerged Run 2. Read AGENTS.md, research/AGENTS.md and RESEARCH.md. Copied the repo strategy and reviewed the journal PDF. Fixed the protocol at 43fe39f before simulating performance. See [source audit](../research/avellaneda-lee-stat-arb/AUDIT.md), [input hashes](../research/avellaneda-lee-stat-arb/inputs.csv) and [protocol](../research/avellaneda-lee-stat-arb/protocol.md).
+
+Ran daily sector ETF and PCA signals with separate ETF and SPY hedge trading. Tested both windows, all opening bands and both cost levels. [Full grid](../research/avellaneda-lee-stat-arb/summary.csv) · [daily results](../research/avellaneda-lee-stat-arb/daily_grid.csv) · [stress months](../research/avellaneda-lee-stat-arb/crisis.csv) · [report](../research/avellaneda-lee-stat-arb/README.md). Reconciled cash, trade durations, hedge turnover, strict thresholds, sampled OU fits and portfolio statistics. PCA led at the next close. Sector ETFs led on same-close fills. Both failed throughout the grid. No locked market data accessed. No live orders.
+
+AVELLANEDA-LEE | DIES | SHARPE ALL / LOCKED N/A / N/A (PCA pre-lock -0.88) | MAX DD -39.72% | T-STAT -4.24 | all 24 lost | NEXT TEST lower turnover
