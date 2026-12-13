@@ -1,0 +1,6 @@
+- [x] Read instructions and snapshot skill
+- [x] Verify paper and inputs
+- [x] Freeze protocol
+- [ ] Rebuild and compare
+- [ ] Verify and gate
+- [ ] Journal and PR preparation
