@@ -1,0 +1,5 @@
+- [x] Read both instruction files and freeze upstream source copy
+- [ ] Recheck original paper, rules and helper functions
+- [ ] Reproduce development results and independently test accounting
+- [ ] Check robustness and enforce lock
+- [ ] Append journal, validate and submit for review
