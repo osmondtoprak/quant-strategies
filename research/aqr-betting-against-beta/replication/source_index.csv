@@ -1,17 +1,17 @@
 id,rule,page,section_or_equation,original_lines,pdf_rectangle,page_url
-A,Stock universe and market benchmark,6,3,"15,46-53",40 650 264 694,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=6
+A,Stock universe and market benchmark,6,3,"15,46-53",40 631 264 694,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=6
 B,Benchmark continued and risk-free leg,6,3,"54-56,66",285 347 508 370,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=6
-C,Excess-return inputs and daily frequency,8,3.1,20-27,285 359 508 413,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=8
+C,Excess-return inputs and daily frequency,8,3.1,20-27,285 358 508 422,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=8
 D,Volatility ratio multiplied by correlation,8,14,28,285 399 508 475,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=8
 E,Separate volatility and correlation horizons,8,3.1,23-27,285 472 508 522,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=8
-F,Daily and overlapping three-session log returns,8,3.1,21-27,285 513 508 567,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=8
+F,Daily and overlapping three-session log returns,8,3.1,21-27,285 511 508 566,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=8
 G,Data sufficiency rules,8,3.1,23-27,285 555 508 608,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=8
-H,Shrinkage rationale,8,3.1,29,285 625 508 652,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=8
+H,Shrinkage rationale,8,3.1,29,285 617 508 652,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=8
 I,Fixed coefficient and prior,9,15,29,35 54 260 134,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=9
-J,Estimation versus realized loading,9,3.1,67-70,35 241 260 302,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=9
+J,Estimation versus realized loading,9,3.1,67-70,35 195 260 302,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=9
 K,Direction of rank and leg split,9,3.2,32-40,35 527 260 592,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=9
 L,"Median split, weighting and frequency",9,3.2,"36-42,58",281 54 506 130,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=9
 M,Centering and normalizing the ranks,9,16,36-40,281 129 506 247,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=9
-N,Leg scaling and financing,9,3.2,41-42,281 235 506 291,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=9
+N,Leg scaling and financing,9,3.2,41-42,281 247 506 290,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=9
 O,Long and short excess payoffs,9,17,"41-42,54-65",281 285 506 331,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=9
-P,Timing of the monthly information set,11,Figure 1,57-65,35 439 506 465,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=11
+P,Timing of the monthly information set,11,Figure 1,57-65,35 439 506 484,https://pages.stern.nyu.edu/~afrazzin/pdf/Betting%20Against%20Beta%20-%20Frazzini%20and%20Pedersen.pdf#page=11

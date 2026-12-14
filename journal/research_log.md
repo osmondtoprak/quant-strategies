@@ -45,3 +45,17 @@ Compared 101 formulas with Appendix A and independently translated 10. Ran the r
 Evaluated both frozen portfolios together once, using a single signal path per universe with standard and doubled charges. No refit or proxy evaluation on the locked data. The locked S&P 500 result was -43.47% and the repo result was -62.30%. Both failed the desk criteria. No orders. [Evaluation log](../research/worldquant-101-alphas/evaluation.json) · [Locked coverage](../research/worldquant-101-alphas/locked_coverage.csv) · [Terminal metrics](../research/worldquant-101-alphas/terminal_metrics.csv) · [Cost reconciliation](../research/worldquant-101-alphas/trading_costs.csv) · [Validation](../research/worldquant-101-alphas/terminal_validation.csv) · [Pass checks](../research/worldquant-101-alphas/criteria.csv).
 
 WORLDQUANT-101 | DIES | SHARPE ALL / LOCKED -3.96 / -2.41 | MAX DD -98.74% | T-STAT -17.97 | turnover and locked losses | NEXT TEST weekly rebalancing
+
+## 2026-12-13 · Betting against beta · Run 2 replication
+
+Branch `research/aqr-betting-against-beta-2026-12-13`. [Research memo](../research/aqr-betting-against-beta/replication/README.md) · [original and paper audit](../research/aqr-betting-against-beta/replication/AUDIT.md) · [frozen tests](../research/aqr-betting-against-beta/replication/protocol.md). Kept the earlier embargo date. The repo 65 ran before today's S&P directory. All returns are after fees, slippage and financing. No orders.
+
+From 2013-02-01 to 2024-12-11, net CAGR was -4.37% and -3.05%, Sharpe -0.194 and -0.148. Realized beta breached ±0.1 in 118/142 and 113/142 full months. [Results](../research/aqr-betting-against-beta/replication/summary.csv) · [monthly leg betas](../research/aqr-betting-against-beta/replication/monthly_legs.csv) · [unshrunk exposures](../research/aqr-betting-against-beta/replication/raw_exposures.csv).
+
+Across both base books the worst month was January 2023 in Repo 65, -18.37% net. Both sides lost. The shorts contributed -14.034 points, led by TSLA, NVDA, META. [Monthly attribution](../research/aqr-betting-against-beta/replication/worst.csv) · [names](../research/aqr-betting-against-beta/replication/worst_holdings.csv).
+
+After checking online membership records and archived yfinance histories, the measured fixed-minus-dated CAGR differences were -1.63 and -3.28 percentage points a year. These conditional estimates cannot recover an unrecorded stock rule or every missing delisting. [Intervals](../research/aqr-betting-against-beta/replication/selection.csv) · [data limitations](../research/aqr-betting-against-beta/replication/MEMBERSHIP.md) · [coverage](../research/aqr-betting-against-beta/replication/selection_coverage.csv).
+
+All 18 main checks failed their combined conditions. The [gate](../research/aqr-betting-against-beta/replication/gate.csv) kept the [locked period closed](../research/aqr-betting-against-beta/replication/holdout.json). [Output checks](../research/aqr-betting-against-beta/replication/output_checks.csv) · [replay of prior run](../research/aqr-betting-against-beta/replication/bridge.csv). The verdict uses the repo 65 pre-lock metrics.
+
+AQR-BAB | DIES | SHARPE ALL / LOCKED N/A / N/A (65 pre-lock -0.19) | MAX DD -54.05% | T-STAT -0.57 | losses and beta breaches | NEXT TEST unshrunk beta limits

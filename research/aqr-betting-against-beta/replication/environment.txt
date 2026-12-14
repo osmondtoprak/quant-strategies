@@ -1,0 +1,10 @@
+# Python 3.13.7 • versions in the research environment
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2
+yfinance==1.8.0
+requests==2.34.2
+PyYAML==6.0.4
+PyMuPDF==2.2
+lxml==6.2.1
