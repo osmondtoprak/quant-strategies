@@ -59,3 +59,18 @@ After checking online membership records and archived yfinance histories, the me
 All 18 main checks failed their combined conditions. The [gate](../research/aqr-betting-against-beta/replication/gate.csv) kept the [locked period closed](../research/aqr-betting-against-beta/replication/holdout.json). [Output checks](../research/aqr-betting-against-beta/replication/output_checks.csv) · [replay of prior run](../research/aqr-betting-against-beta/replication/bridge.csv). The verdict uses the repo 65 pre-lock metrics.
 
 AQR-BAB | DIES | SHARPE ALL / LOCKED N/A / N/A (65 pre-lock -0.19) | MAX DD -54.05% | T-STAT -0.57 | losses and beta breaches | NEXT TEST unshrunk beta limits
+
+## 2026-12-13 · Avellaneda–Lee · Run 3 replication
+
+Branch research/avellaneda-lee-stat-arb-2026-12-13. Read the desk and research instructions. Copied the [strategy](../research/avellaneda-lee-stat-arb/replication/upstream.py) and [skill](../research/avellaneda-lee-stat-arb/replication/SKILL.md), mapped [paper passages](../research/avellaneda-lee-stat-arb/replication/source_index.csv) in the [code audit](../research/avellaneda-lee-stat-arb/replication/AUDIT.md), and froze the [protocol](../research/avellaneda-lee-stat-arb/replication/protocol.md) before evaluation. Kept the earlier embargo. No orders.
+
+**PCA lost less.** From 2000-01-03 to 2024-12-11 the ETF and PCA books had Sharpe ratios of -1.002 and -0.846, drew down -43.74% and -39.05%, held stocks for 10.05 and 8.73 sessions on average, and traded 31.63× and 26.63× equity per year. Both the sector funds and SPY traded at the next close with fees and slippage. [Memo](../research/avellaneda-lee-stat-arb/replication/README.md) · [All cases](../research/avellaneda-lee-stat-arb/replication/summary.csv) · [Costs](../research/avellaneda-lee-stat-arb/replication/costs.csv) · [Hedge audit](../research/avellaneda-lee-stat-arb/replication/book_checks.csv).
+
+- August 2007 — ETF -0.03%, PCA -0.17%.
+- March 2020 — ETF +2.31%, PCA -1.07%.
+
+[Stress months](../research/avellaneda-lee-stat-arb/replication/stress_months.csv) · [Daily books](../research/avellaneda-lee-stat-arb/replication/daily.csv.gz) · [Monthly results](../research/avellaneda-lee-stat-arb/replication/monthly.csv) · [Reconciliation](../research/avellaneda-lee-stat-arb/replication/reconciliation.csv) · [Verification](../research/avellaneda-lee-stat-arb/replication/published_checks.csv). The fixed list and sector assignments carry survivorship bias. The paired 95% interval for PCA’s Sharpe advantage was [-0.23, +0.54] on complete months. [Resampling](../research/avellaneda-lee-stat-arb/replication/ranking_interval.csv).
+
+All 24 main tests lost money. With costs doubled, the two baseline Sharpe ratios were -2.511 and -2.236. The [checks](../research/avellaneda-lee-stat-arb/replication/gate.csv) kept the [holdout sealed](../research/avellaneda-lee-stat-arb/replication/holdout.json). Drawdown and t in the verdict use the pre-lock PCA portfolio.
+
+AVELLANEDA-LEE | DIES | SHARPE ALL / LOCKED N/A / N/A (PCA pre-lock -0.85) | MAX DD -39.05% | T-STAT -3.90 | all 24 lost after costs | NEXT TEST hedge rebalance bands

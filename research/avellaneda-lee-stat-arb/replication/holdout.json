@@ -1,0 +1,18 @@
+{
+  "permitted": false,
+  "locked_accessed": false,
+  "latest_market_input": "2024-12-11",
+  "cutoff_exclusive": "2024-12-12",
+  "grid_cases": 24,
+  "failed": 24,
+  "loss_count": 24,
+  "leader": "PCA",
+  "sha256": {
+    "protocol.md": "3c67a6b445fbb9f3838250a929941380e38c49fa779a3a055463b1eb8389da2a",
+    "inputs.csv": "3e5719930463f525e53aa5699d97f4a78776cb973581a219f07a34f1932126bf",
+    "summary.csv": "c5c39aa4488694323179eda25f726536ac36a0ff25016453d57c58a198c2d260",
+    "gate.csv": "0e07c11d90a91bbf7509e48c5893d81665a86d8ba3eba1b1c110fccfc5faa25f",
+    "monthly.csv": "0515f4fac797eb71f024296457279a483c42cb7fd6fae658b4eecba2e4eee72b",
+    "daily.csv.gz": "948e2b578d2b1ac1e62d27fd0f90f03878a96428f91aef2fc46f4347e6adc486"
+  }
+}
