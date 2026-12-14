@@ -11,23 +11,36 @@ URL = "https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20
 HASH = "3e3d712fbec2980fda7e9c4767a21a448df1bbb6f4e2670c3c28f7a863829fc5"
 # One cover sheet precedes journal page 761. A passage can continue in the next column.
 RANGES = [
+    (
+        "A0",
+        "Daily estimation, sample dates and stock coverage",
+        3,
+        (299, 612, 546, 758),
+        "1",
+        "48–57, 67–68",
+    ),
     ("A", "Universe and point-in-time size filter", 4, (51, 64, 298, 124), "1", "48–57"),
     ("B", "Estimation window", 4, (51, 123, 298, 244), "1", "20, 66–76"),
     ("C", "Information available and trading costs", 4, (51, 243, 298, 387), "1", "67–68, 88"),
     ("D", "Factor regression", 4, (307, 64, 553, 287), "4–5", "26–33"),
+    ("D1", "Net portfolio betas", 4, (307, 287, 554, 408), "6", "82–85"),
+    ("D2", "Stocks used to estimate PCA", 4, (307, 619, 554, 742), "2.1", "PCA"),
     ("E", "Adjusted returns and standardization", 5, (42, 63, 289, 317), "2.1", "57"),
     ("F", "Sample correlation and 252-session history", 5, (42, 317, 289, 606), "8", "PCA"),
     ("G", "Descending eigensystem", 5, (42, 605, 289, 739), "2.1", "PCA"),
-    ("H", "Tradable eigenportfolio weights and returns", 5, (299, 390, 548, 635), "9", "PCA"),
+    ("H", "Tradable eigenportfolio weights and returns", 5, (299, 393, 548, 647), "9", "PCA"),
     ("I", "One sector fund per stock", 8, (51, 756, 297, 787), "2.3", "51–61"),
     ("J", "Sector regression continued", 8, (307, 312, 554, 396), "2.3", "26–33"),
-    ("K", "OU mean reversion and stationary variance", 10, (51, 423, 300, 589), "13–14", "34–42"),
+    ("K", "OU mean reversion and stationary variance", 10, (51, 423, 300, 583), "13–14", "34–42"),
     ("L", "Speed threshold and pure s-score", 10, (307, 515, 554, 762), "15", "21–22, 39–45"),
     ("M", "Four strict directions and hedge amounts", 11, (42, 389, 288, 565), "16", "23, 77–85"),
     ("N", "Numerical opening and closing bands", 11, (42, 564, 288, 760), "4.1", "23, 77–81"),
+    ("N1", "Signal without a drift adjustment", 12, (51, 187, 297, 393), "4.2", "43–45"),
     ("O", "Daily review, invalid fits, close and costs", 12, (51, 451, 298, 612), "5", "67–81, 88"),
     ("P", "Portfolio cash and stock accounting", 12, (51, 609, 299, 736), "5", "82–88"),
     ("Q", "Equal stock allocation and financing assumptions", 12, (307, 63, 553, 219), "5", "82"),
+    ("Q1", "Leverage and holding the full stock position", 12, (307, 219, 553, 472), "5", "82"),
+    ("Q2", "SPY identified for the market hedge", 12, (307, 680, 553, 715), "5.1", "PCA"),
     ("R", "Existing positions and entry-only sizing", 12, (51, 742, 554, 783), "5 footnote", "82"),
     ("S", "Cross-sectional centering across models", 13, (42, 613, 289, 785), "18", "43–45"),
     ("T", "Traded sector ETFs", 13, (299, 622, 547, 784), "5.2", "82–85"),
@@ -37,7 +50,8 @@ RANGES = [
     ("X", "Cumulative residuals and zero endpoint", 22, (307, 63, 554, 330), "Appendix A", "33"),
     ("Y", "AR pairs, intercept, speed and scale", 22, (307, 328, 554, 616), "A1", "34–42"),
     ("Z", "Rejection and equilibrium score", 22, (307, 618, 554, 760), "Appendix A", "39–45"),
-    ("AA", "Score with centered mean", 23, (42, 61, 546, 177), "A2", "43–45"),
+    ("AA", "Zero endpoint and centered mean", 23, (42, 61, 289, 177), "Appendix A", "43–45"),
+    ("AA1", "Centered score continued", 23, (299, 61, 546, 160), "A2", "43–45"),
 ]
 
 

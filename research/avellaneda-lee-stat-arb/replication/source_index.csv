@@ -1,21 +1,27 @@
 id,rule,journal_page,pdf_page,section_or_equation,upstream_lines,rectangle,url
+A0,"Daily estimation, sample dates and stock coverage",762,3,1,"48–57, 67–68",299 612 546 758,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=3
 A,Universe and point-in-time size filter,763,4,1,48–57,51 64 298 124,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=4
 B,Estimation window,763,4,1,"20, 66–76",51 123 298 244,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=4
 C,Information available and trading costs,763,4,1,"67–68, 88",51 243 298 387,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=4
 D,Factor regression,763,4,4–5,26–33,307 64 553 287,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=4
+D1,Net portfolio betas,763,4,6,82–85,307 287 554 408,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=4
+D2,Stocks used to estimate PCA,763,4,2.1,PCA,307 619 554 742,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=4
 E,Adjusted returns and standardization,764,5,2.1,57,42 63 289 317,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=5
 F,Sample correlation and 252-session history,764,5,8,PCA,42 317 289 606,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=5
 G,Descending eigensystem,764,5,2.1,PCA,42 605 289 739,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=5
-H,Tradable eigenportfolio weights and returns,764,5,9,PCA,299 390 548 635,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=5
+H,Tradable eigenportfolio weights and returns,764,5,9,PCA,299 393 548 647,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=5
 I,One sector fund per stock,767,8,2.3,51–61,51 756 297 787,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=8
 J,Sector regression continued,767,8,2.3,26–33,307 312 554 396,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=8
-K,OU mean reversion and stationary variance,769,10,13–14,34–42,51 423 300 589,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=10
+K,OU mean reversion and stationary variance,769,10,13–14,34–42,51 423 300 583,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=10
 L,Speed threshold and pure s-score,769,10,15,"21–22, 39–45",307 515 554 762,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=10
 M,Four strict directions and hedge amounts,770,11,16,"23, 77–85",42 389 288 565,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=11
 N,Numerical opening and closing bands,770,11,4.1,"23, 77–81",42 564 288 760,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=11
+N1,Signal without a drift adjustment,771,12,4.2,43–45,51 187 297 393,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=12
 O,"Daily review, invalid fits, close and costs",771,12,5,"67–81, 88",51 451 298 612,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=12
 P,Portfolio cash and stock accounting,771,12,5,82–88,51 609 299 736,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=12
 Q,Equal stock allocation and financing assumptions,771,12,5,82,307 63 553 219,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=12
+Q1,Leverage and holding the full stock position,771,12,5,82,307 219 553 472,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=12
+Q2,SPY identified for the market hedge,771,12,5.1,PCA,307 680 553 715,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=12
 R,Existing positions and entry-only sizing,771,12,5 footnote,82,51 742 554 783,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=12
 S,Cross-sectional centering across models,772,13,18,43–45,42 613 289 785,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=13
 T,Traded sector ETFs,772,13,5.2,82–85,299 622 547 784,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=13
@@ -25,4 +31,5 @@ W,OLS with an intercept,781,22,Appendix A,26–32,51 577 299 761,https://traders
 X,Cumulative residuals and zero endpoint,781,22,Appendix A,33,307 63 554 330,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=22
 Y,"AR pairs, intercept, speed and scale",781,22,A1,34–42,307 328 554 616,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=22
 Z,Rejection and equilibrium score,781,22,Appendix A,39–45,307 618 554 760,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=22
-AA,Score with centered mean,782,23,A2,43–45,42 61 546 177,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=23
+AA,Zero endpoint and centered mean,782,23,Appendix A,43–45,42 61 289 177,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=23
+AA1,Centered score continued,782,23,A2,43–45,299 61 546 160,https://traders.berkeley.edu/papers/Statistical%20arbitrage%20in%20the%20US%20equities%20market.pdf#page=23

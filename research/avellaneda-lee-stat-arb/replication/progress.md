@@ -3,4 +3,4 @@
 - [x] Freeze the tests, cost assumptions, stress months and gate
 - [x] Calculate ETF and PCA residuals and daily after-cost books
 - [x] Reconcile hedge trades, attacks and crisis windows
-- [ ] Prepare the verdict, evidence and journal for review
+- [x] Prepare the verdict, evidence and journal for review
