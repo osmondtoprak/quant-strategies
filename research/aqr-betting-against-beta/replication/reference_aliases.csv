@@ -1,0 +1,40 @@
+listed,quote,action,min,max,count
+ABC,COR,alias proxy,2013-01-31,2023-07-31,127
+ADS,BFH,alias proxy,2013-12-31,2020-05-29,78
+AGN,,exclude identity break,2013-01-31,2015-02-27,26
+ANTM,ELV,alias proxy,2013-01-31,2022-05-31,113
+BBT,TFC,alias proxy,2013-01-31,2019-11-29,83
+BHGE,BKR,alias proxy,2017-07-31,2019-09-30,27
+BHGE,,exclude identity break,2013-01-31,2017-06-30,54
+BK,BNY,alias proxy,2013-01-31,2024-11-29,143
+BLL,BALL,alias proxy,2013-01-31,2022-04-29,112
+CTL,LUMN,alias proxy,2013-01-31,2020-08-31,92
+DD,,exclude identity break,2013-01-31,2017-08-31,56
+DELL,,exclude identity break,2013-01-31,2013-09-30,9
+DOW,,exclude identity break,2013-01-31,2017-08-31,56
+EQR,VMRK,alias proxy,2013-01-31,2024-11-29,143
+FB,META,alias proxy,2013-12-31,2022-05-31,102
+FBHS,FBIN,alias proxy,2016-06-30,2022-11-30,78
+FI,FISV,alias proxy,2023-06-30,2024-11-29,18
+FLT,CPAY,alias proxy,2018-06-29,2024-02-29,69
+FRC,FRCB,alias proxy,2019-01-31,2023-04-28,52
+GPS,GAP,alias proxy,2013-01-31,2022-01-31,109
+HCP,DOC,alias proxy,2013-01-31,2019-10-31,82
+HFC,DINO,alias proxy,2018-06-29,2021-05-28,36
+HRS,LHX,alias proxy,2013-01-31,2019-05-31,77
+JEC,J,alias proxy,2013-01-31,2019-11-29,83
+KORS,CPRI,alias proxy,2013-11-29,2015-12-31,26
+KORS,,duplicate quote,2016-01-29,2018-08-31,32
+LB,BBWI,alias proxy,2013-01-31,2021-07-30,103
+MMC,MRSH,alias proxy,2013-01-31,2024-11-29,143
+MYL,VTRS,alias proxy,2013-01-31,2020-10-30,94
+NLOK,GEN,alias proxy,2019-11-29,2022-10-31,36
+PEAK,DOC,alias proxy,2019-11-29,2024-02-29,52
+PKI,RVTY,alias proxy,2013-01-31,2023-04-28,124
+RE,EG,alias proxy,2017-06-30,2023-06-30,73
+SNDK,,exclude identity break,2013-01-31,2016-04-29,40
+SYMC,GEN,alias proxy,2013-01-31,2019-10-31,82
+TMK,GL,alias proxy,2013-01-31,2019-07-31,79
+UTX,RTX,alias proxy,2013-01-31,2020-03-31,87
+WLTW,WTW,alias proxy,2016-01-29,2021-12-31,72
+WYND,TNL,alias proxy,2013-01-31,2018-04-30,64

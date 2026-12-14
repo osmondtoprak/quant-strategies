@@ -1,0 +1,2 @@
+series,url,first,last,n,sha256
+DGS3MO,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=1992-12-01&coed=2024-12-11,1992-12-01,2024-12-11,8357,01d47cc9ed6dc7baef26454654db9508bb9c4c5ab30038e0372f2b7c5edf37ae

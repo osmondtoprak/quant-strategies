@@ -1,0 +1,504 @@
+symbol,sector,entry,cik,repo
+MMM,Industrials,1957-03-04,66740,False
+AOS,Industrials,2017-07-26,91142,False
+ABT,Health Care,1957-03-04,1800,True
+ABBV,Health Care,2012-12-31,1551152,True
+ACN,Information Technology,2011-07-06,1467373,False
+ADBE,Information Technology,1997-05-05,796343,True
+AMD,Information Technology,2017-03-20,2488,True
+AFL,Financials,1999-05-28,4977,False
+A,Health Care,2000-06-05,1090872,False
+APD,Materials,1985-04-30,2969,False
+ABNB,Consumer Discretionary,2023-09-18,1559720,False
+AKAM,Information Technology,2007-07-12,1086222,False
+ALB,Materials,2016-07-01,915913,False
+ARE,Real Estate,2017-03-20,1035443,False
+ALGN,Health Care,2017-06-19,1097149,False
+ALLE,Industrials,2013-12-02,1579241,False
+LNT,Utilities,2016-07-01,352541,False
+ALL,Financials,1995-07-13,899051,False
+GOOGL,Communication Services,2006-04-03,1652044,True
+GOOG,Communication Services,2014-04-03,1652044,False
+MO,Consumer Staples,1957-03-04,764180,False
+AMZN,Consumer Discretionary,2005-11-18,1018724,True
+AMCR,Materials,2019-06-07,1748790,False
+AEE,Utilities,1991-09-19,1002910,False
+AEP,Utilities,1957-03-04,4904,False
+AXP,Financials,1976-06-30,4962,True
+AIG,Financials,1980-03-31,5272,False
+AMT,Real Estate,2007-11-19,1053507,False
+AWK,Utilities,2016-03-04,1410636,False
+AMP,Financials,2005-10-03,820027,False
+AME,Industrials,2013-09-23,1037868,False
+AMGN,Health Care,1992-01-02,318154,True
+APH,Information Technology,2008-09-30,820313,False
+ADI,Information Technology,1999-10-12,6281,False
+AON,Financials,1996-04-23,315293,False
+APA,Energy,1997-07-28,1841666,False
+APO,Financials,2024-12-23,1858681,False
+AAPL,Information Technology,1982-11-30,320193,True
+AMAT,Information Technology,1995-03-16,6951,False
+APP,Communication Services,2025-09-22,1751008,False
+APTV,Consumer Discretionary,2012-12-24,1521332,False
+ACGL,Financials,2022-11-01,947484,False
+ADM,Consumer Staples,1957-03-04,7084,False
+ARES,Financials,2025-12-11,1176948,False
+ANET,Information Technology,2018-08-28,1596532,False
+AJG,Financials,2016-05-31,354190,False
+AIZ,Financials,2007-04-10,1267238,False
+T,Communication Services,1983-11-30,732717,False
+ATO,Utilities,2019-02-15,731802,False
+ADSK,Information Technology,1989-12-01,769397,False
+ADP,Industrials,1981-03-31,8670,False
+AZO,Consumer Discretionary,1997-01-02,866787,False
+AVY,Materials,1987-12-31,8818,False
+AXON,Industrials,2023-05-04,1069183,False
+BKR,Energy,2017-07-07,1701605,False
+BALL,Materials,1984-10-31,9389,False
+BAC,Financials,1976-06-30,70858,True
+BAX,Health Care,1972-09-30,10456,False
+BDX,Health Care,1972-09-30,10795,False
+BRK-B,Financials,2010-02-16,1067983,True
+BBY,Consumer Discretionary,1999-06-29,764478,False
+BIIB,Health Care,2003-11-13,875045,False
+BLK,Financials,2011-04-04,2012383,True
+BX,Financials,2023-09-18,1393818,False
+XYZ,Financials,2025-07-23,1512673,False
+BE,Industrials,2026-09-21,1664703,False
+BNY,Financials,1995-03-31,1390777,False
+BA,Industrials,1957-03-04,12927,True
+BKNG,Consumer Discretionary,2009-11-06,1075531,False
+BSX,Health Care,1995-02-24,885725,False
+BMY,Health Care,1957-03-04,14272,False
+AVGO,Information Technology,2014-05-08,1730168,True
+BR,Industrials,2018-06-18,1383312,False
+BRO,Financials,2021-09-20,79282,False
+BF-B,Consumer Staples,1982-10-31,14693,False
+BG,Consumer Staples,2023-03-15,1996862,False
+BXP,Real Estate,2006-04-03,1037540,False
+CHRW,Industrials,2007-03-02,1043277,False
+CDNS,Information Technology,2017-09-18,813672,False
+CPT,Real Estate,2022-04-04,906345,False
+COF,Financials,1998-07-01,927628,False
+CAH,Health Care,1997-05-27,721371,False
+CCL,Consumer Discretionary,1998-12-22,815097,False
+CARR,Industrials,2020-04-03,1783180,False
+CVNA,Consumer Discretionary,2025-12-22,1690820,False
+CASY,Consumer Staples,2026-04-09,726958,False
+CAT,Industrials,1957-03-04,18230,True
+CBOE,Financials,2017-03-01,1374310,False
+CBRE,Real Estate,2006-11-10,1138118,False
+CDW,Information Technology,2019-09-23,1402057,False
+COR,Health Care,2001-08-30,1140859,False
+CNC,Health Care,2016-03-30,1071739,False
+CNP,Utilities,1985-07-31,1130310,False
+CF,Materials,2008-08-27,1324404,False
+CRL,Health Care,2021-05-14,1100682,False
+SCHW,Financials,1997-06-02,316709,False
+CHTR,Communication Services,2016-09-08,1091667,False
+CVX,Energy,1957-03-04,93410,True
+CMG,Consumer Discretionary,2011-04-28,1058090,False
+CB,Financials,2010-07-15,896159,False
+CHD,Consumer Staples,2015-12-29,313927,False
+CIEN,Information Technology,2026-02-09,936395,False
+CI,Health Care,1976-06-30,1739940,False
+CINF,Financials,1997-12-18,20286,False
+CTAS,Industrials,2001-03-01,723254,False
+CSCO,Information Technology,1993-12-01,858877,True
+C,Financials,1988-05-31,831001,True
+CFG,Financials,2016-01-29,759944,False
+CLX,Consumer Staples,1969-03-31,21076,False
+CME,Financials,2006-08-11,1156375,False
+CMS,Utilities,1957-03-04,811156,False
+KO,Consumer Staples,1957-03-04,21344,True
+CTSH,Information Technology,2006-11-17,1058290,False
+COHR,Information Technology,2026-03-23,820318,False
+COIN,Financials,2025-05-19,1679788,False
+CL,Consumer Staples,1957-03-04,21665,False
+CMCSA,Communication Services,2002-11-19,1166691,False
+FIX,Industrials,2025-12-22,1035983,False
+COP,Energy,1957-03-04,1163165,True
+ED,Utilities,1957-03-04,1047862,False
+STZ,Consumer Staples,2005-07-01,16918,False
+CEG,Utilities,2022-02-02,1868275,False
+COO,Health Care,2016-09-23,711404,False
+CPRT,Industrials,2018-07-02,900075,False
+GLW,Information Technology,1995-02-27,24741,False
+CPAY,Financials,2018-06-20,1175454,False
+CSGP,Real Estate,2022-09-19,1057352,False
+COST,Consumer Staples,1993-10-01,909832,True
+CRH,Materials,2025-12-22,849395,False
+CRWD,Information Technology,2024-06-24,1535527,False
+CCI,Real Estate,2012-03-14,1051470,False
+CSX,Industrials,1957-03-04,277948,False
+CMI,Industrials,1965-03-31,26172,False
+CVS,Health Care,1957-03-04,64803,False
+DHR,Health Care,1998-11-18,313616,False
+DRI,Consumer Discretionary,1995-05-31,940944,False
+DDOG,Information Technology,2025-07-09,1561550,False
+DVA,Health Care,2008-07-31,927066,False
+DECK,Consumer Discretionary,2024-03-18,910521,False
+DE,Industrials,1957-03-04,315189,True
+DELL,Information Technology,2024-09-23,1571996,False
+DAL,Industrials,2013-09-11,27904,False
+DVN,Energy,2000-08-30,1090012,False
+DXCM,Health Care,2020-05-12,1093557,False
+FANG,Energy,2018-12-03,1539838,False
+DLR,Real Estate,2016-05-18,1297996,False
+DG,Consumer Staples,2012-12-03,29534,False
+DLTR,Consumer Staples,2011-12-19,935703,False
+D,Utilities,2016-11-30,715957,False
+DPZ,Consumer Discretionary,2020-05-12,1286681,False
+DASH,Consumer Discretionary,2025-03-24,1792789,False
+DOV,Industrials,1985-10-31,29905,False
+DOW,Materials,2019-04-01,1751788,False
+DHI,Consumer Discretionary,2005-06-22,882184,False
+DTE,Utilities,1957-03-04,936340,False
+DUK,Utilities,1976-06-30,1326160,True
+DD,Industrials,2019-06-03,1666700,False
+ETN,Industrials,1957-03-04,1551182,False
+EBAY,Consumer Discretionary,2002-07-22,1065088,False
+ECHO,Communication Services,2026-03-23,1415404,False
+ECL,Materials,1989-01-31,31462,False
+EIX,Utilities,1957-03-04,827052,False
+EW,Health Care,2011-04-01,1099800,False
+ELV,Health Care,2002-07-25,1156039,False
+EME,Industrials,2025-09-22,105634,False
+EMR,Industrials,1965-03-31,32604,False
+ETR,Utilities,1957-03-04,65984,False
+EOG,Energy,2000-11-02,821189,True
+EQT,Energy,2022-10-03,33213,False
+EFX,Industrials,1997-06-19,33185,False
+EQIX,Real Estate,2015-03-20,1101239,False
+ERIE,Financials,2024-09-23,922621,False
+ESS,Real Estate,2014-04-02,920522,False
+EL,Consumer Staples,2006-01-05,1001250,False
+EG,Financials,2017-06-19,1095073,False
+EVRG,Utilities,2018-06-05,1711269,False
+P,Information Technology,2026-09-21,1474432,False
+ES,Utilities,2009-07-24,72741,False
+EXC,Utilities,1957-03-04,1109357,False
+EXE,Energy,2025-03-24,895126,False
+EXPE,Consumer Discretionary,2007-10-02,1324424,False
+EXPD,Industrials,2007-10-10,746515,False
+EXR,Real Estate,2016-01-19,1289490,False
+XOM,Energy,1957-03-04,2115436,True
+FFIV,Information Technology,2010-12-20,1048695,False
+FDS,Financials,2021-12-20,1013237,False
+FICO,Information Technology,2023-03-20,814547,False
+FAST,Industrials,2008-09-15,815556,False
+FRT,Real Estate,2016-02-01,34903,False
+FDX,Industrials,1980-12-31,1048911,False
+FDXF,Industrials,2026-06-01,2082247,False
+FERG,Industrials,2026-08-05,2011641,False
+FIS,Financials,2006-11-10,1136893,False
+FITB,Financials,1996-03-29,35527,False
+FSLR,Information Technology,2022-12-19,1274494,False
+FE,Utilities,1997-11-28,1031296,False
+FISV,Financials,2001-04-02,798354,False
+FLEX,Information Technology,2026-06-22,866374,False
+F,Consumer Discretionary,1957-03-04,37996,False
+FTNT,Information Technology,2018-10-11,1262039,False
+FTV,Industrials,2016-07-01,1659166,False
+FOXA,Communication Services,2019-03-19,1754301,False
+FOX,Communication Services,2019-03-19,1754301,False
+BEN,Financials,1998-04-30,38777,False
+FCX,Materials,2011-07-01,831259,True
+GRMN,Consumer Discretionary,2012-12-12,1121788,False
+IT,Information Technology,2017-04-05,749251,False
+GE,Industrials,1957-03-04,40545,True
+GEHC,Health Care,2023-01-04,1932393,False
+GEV,Industrials,2024-04-02,1996810,False
+GEN,Information Technology,2003-03-25,849399,False
+GNRC,Industrials,2021-03-22,1474735,False
+GD,Industrials,1957-03-04,40533,False
+GIS,Consumer Staples,1957-03-04,40704,False
+GM,Consumer Discretionary,2013-06-06,1467858,False
+GPC,Consumer Discretionary,1973-12-31,40987,False
+GILD,Health Care,2004-07-01,882095,False
+GPN,Financials,2016-04-25,1123360,False
+GL,Financials,1989-04-30,320335,False
+GDDY,Information Technology,2024-06-24,1609711,False
+GS,Financials,2002-07-22,886982,True
+HAL,Energy,1957-03-04,45012,False
+HIG,Financials,1957-03-04,874766,False
+HAS,Consumer Discretionary,1984-09-30,46080,False
+HCA,Health Care,2015-01-27,860730,False
+DOC,Real Estate,2008-03-31,765880,False
+HSIC,Health Care,2015-03-17,1000228,False
+HSY,Consumer Staples,1957-03-04,47111,False
+HPE,Information Technology,2015-11-02,1645590,False
+HLT,Consumer Discretionary,2017-06-19,1585689,False
+HD,Consumer Discretionary,1988-03-31,354950,True
+HONA,Industrials,2026-06-29,2089271,False
+HON,Industrials,1957-03-04,773840,True
+HRL,Consumer Staples,2009-03-04,48465,False
+HST,Real Estate,2007-03-20,1070750,False
+HWM,Industrials,2016-10-21,4281,False
+HPQ,Information Technology,1974-12-31,47217,False
+HUBB,Industrials,2023-10-18,48898,False
+HUM,Health Care,2012-12-10,49071,False
+HBAN,Financials,1997-08-28,49196,False
+HII,Industrials,2018-01-03,1501585,False
+IBM,Information Technology,1957-03-04,51143,True
+IEX,Industrials,2019-08-09,832101,False
+IDXX,Health Care,2017-01-05,874716,False
+ITW,Industrials,1986-02-28,49826,False
+ILMN,Health Care,2026-09-21,1110803,False
+INCY,Health Care,2017-02-28,879169,False
+IR,Industrials,2020-03-03,1699150,False
+PODD,Health Care,2023-03-15,1145197,False
+INTC,Information Technology,1976-12-31,50863,True
+IBKR,Financials,2025-08-28,1381197,False
+ICE,Financials,2007-09-26,1571949,False
+IFF,Materials,1976-03-31,51253,False
+IP,Materials,1957-03-04,51434,False
+INTU,Information Technology,2000-12-05,896878,False
+ISRG,Health Care,2008-06-02,1035267,False
+IVZ,Financials,2008-08-21,914208,False
+INVH,Real Estate,2022-09-19,1687229,False
+IQV,Health Care,2017-08-29,1478242,False
+IRM,Real Estate,2009-01-06,1020569,False
+JBHT,Industrials,2015-07-01,728535,False
+JBL,Information Technology,2023-12-18,898293,False
+JKHY,Financials,2018-11-13,779152,False
+J,Industrials,2007-10-26,52988,False
+JNJ,Health Care,1973-06-30,200406,True
+JCI,Industrials,2010-08-27,833444,False
+JPM,Financials,1975-06-30,19617,True
+KDP,Consumer Staples,2022-06-21,1418135,False
+KEY,Financials,1994-03-01,91576,False
+KEYS,Information Technology,2018-11-06,1601046,False
+KMB,Consumer Staples,1957-03-04,55785,False
+KIM,Real Estate,2006-04-04,879101,False
+KMI,Energy,2012-05-25,1506307,False
+KKR,Financials,2024-06-24,1404912,False
+KLAC,Information Technology,1997-09-30,319201,False
+KHC,Consumer Staples,2015-07-06,1637459,False
+KR,Consumer Staples,1957-03-04,56873,False
+LHX,Industrials,2008-09-22,202058,False
+LH,Health Care,2004-11-01,920148,False
+LRCX,Information Technology,2012-06-29,707549,False
+LVS,Consumer Discretionary,2019-10-03,1300514,False
+LDOS,Industrials,2019-08-09,1336920,False
+LEN,Consumer Discretionary,2005-10-04,920760,False
+LII,Industrials,2024-12-23,1069202,False
+LLY,Health Care,1970-12-31,59478,True
+LIN,Materials,1992-07-01,1707925,False
+LYV,Communication Services,2019-12-23,1335258,False
+LMT,Industrials,1957-03-04,936468,True
+L,Financials,1995-05-31,60086,False
+LOW,Consumer Discretionary,1984-02-29,60667,True
+LULU,Consumer Discretionary,2023-10-18,1397187,False
+LITE,Information Technology,2026-03-23,1633978,False
+LYB,Materials,2012-09-05,1489393,False
+MTB,Financials,2004-02-23,36270,False
+MPC,Energy,2011-07-01,1510295,False
+MAR,Consumer Discretionary,1998-05-29,1048286,False
+MRSH,Financials,1987-08-31,62709,False
+MLM,Materials,2014-07-02,916076,False
+MRVL,Information Technology,2026-06-22,1835632,False
+MAS,Industrials,1981-06-30,62996,False
+MA,Financials,2008-07-18,1141391,False
+MKC,Consumer Staples,2003-03-20,63754,False
+MCD,Consumer Discretionary,1970-06-30,63908,True
+MCK,Health Care,1999-01-13,927653,False
+MDT,Health Care,1986-10-31,1613103,False
+MRK,Health Care,1957-03-04,310158,True
+META,Communication Services,2013-12-23,1326801,True
+MET,Financials,2000-12-11,1099219,False
+MTD,Health Care,2016-09-06,1037646,False
+MGM,Consumer Discretionary,2017-07-26,789570,False
+MCHP,Information Technology,2007-09-07,827054,False
+MU,Information Technology,1994-09-27,723125,False
+MSFT,Information Technology,1994-06-01,789019,True
+MAA,Real Estate,2016-12-02,912595,False
+MRNA,Health Care,2021-07-21,1682852,False
+MDLZ,Consumer Staples,2012-10-02,1103982,True
+MPWR,Information Technology,2021-02-12,1280452,False
+MNST,Consumer Staples,2012-06-28,865752,False
+MCO,Financials,1998-07-01,1059556,False
+MS,Financials,1993-07-29,895421,True
+MOS,Materials,2011-09-26,1285785,False
+MSI,Information Technology,1957-03-04,68505,False
+MSCI,Financials,2018-04-04,1408198,False
+NDAQ,Financials,2008-10-22,1120193,False
+NTAP,Information Technology,1999-06-25,1002047,False
+NFLX,Communication Services,2010-12-20,1065280,False
+NEM,Materials,1969-06-30,1164727,False
+NWSA,Communication Services,2013-08-01,1564708,False
+NWS,Communication Services,2015-09-18,1564708,False
+NEE,Utilities,1976-06-30,753308,True
+NKE,Consumer Discretionary,1988-11-30,320187,True
+NI,Utilities,2000-11-02,1111711,False
+NDSN,Industrials,2022-02-15,72331,False
+NSC,Industrials,1957-03-04,702165,False
+NTRS,Financials,1998-01-30,73124,False
+NOC,Industrials,1957-03-04,1133421,False
+NCLH,Consumer Discretionary,2017-10-13,1513761,False
+NRG,Utilities,2010-01-29,1013871,False
+NUE,Materials,1985-04-30,73309,False
+NVDA,Information Technology,2001-11-30,1045810,True
+NVR,Consumer Discretionary,2019-09-26,906163,False
+NXPI,Information Technology,2021-03-22,1413447,False
+ORLY,Consumer Discretionary,2009-03-27,898173,False
+OXY,Energy,1957-03-04,797468,False
+OKTA,Information Technology,2026-11-04,1660134,False
+ODFL,Industrials,2019-12-09,878927,False
+OMC,Communication Services,1997-12-31,29989,False
+ON,Information Technology,2022-06-21,1097864,False
+OKE,Energy,2010-03-15,1039684,False
+ORCL,Information Technology,1989-08-31,1341439,True
+OTIS,Industrials,2020-04-03,1781335,False
+PCAR,Industrials,1980-12-31,75362,False
+PKG,Materials,2017-07-26,75677,False
+PLTR,Information Technology,2024-09-23,1321655,False
+PANW,Information Technology,2023-06-20,1327567,False
+PH,Industrials,1985-11-30,76334,False
+PAYX,Industrials,1998-10-01,723531,False
+PYPL,Financials,2015-07-20,1633917,False
+PNR,Industrials,2012-10-01,77360,False
+PEP,Consumer Staples,1957-03-04,77476,True
+PFE,Health Care,1957-03-04,78003,True
+PCG,Utilities,2022-10-03,1004980,False
+PM,Consumer Staples,2008-03-31,1413329,True
+PSX,Energy,2012-05-01,1534701,False
+PNW,Utilities,1999-10-04,764622,False
+PNC,Financials,1988-04-30,713676,False
+PPG,Materials,1957-03-04,79879,False
+PPL,Utilities,2001-10-01,922224,False
+PFG,Financials,2002-07-22,1126328,False
+PG,Consumer Staples,1957-03-04,80424,True
+PGR,Financials,1997-08-04,80661,False
+PLD,Real Estate,2003-07-17,1045609,False
+PRU,Financials,2002-07-22,1137774,False
+PTC,Information Technology,2021-04-20,857005,False
+PEG,Utilities,1957-03-04,788784,False
+PSA,Real Estate,2005-08-19,1393311,False
+PHM,Consumer Discretionary,1984-04-30,822416,False
+Q,Information Technology,2025-11-03,2058873,False
+QCOM,Information Technology,1999-07-22,804328,True
+PWR,Industrials,2009-07-01,1050915,False
+DGX,Health Care,2002-12-12,1022079,False
+RL,Consumer Discretionary,2007-02-02,1037038,False
+RJF,Financials,2017-03-20,720005,False
+RDDT,Communication Services,2026-08-18,1713445,False
+O,Real Estate,2015-04-07,726728,False
+REG,Real Estate,2017-03-02,910606,False
+REGN,Health Care,2013-05-01,872589,False
+RF,Financials,1998-08-28,1281761,False
+RSG,Industrials,2008-12-05,1060391,False
+RMD,Health Care,2017-07-26,943819,False
+RVTY,Health Care,1985-05-31,31791,False
+HOOD,Financials,2025-09-22,1783879,False
+RKT,Financials,2026-12-04,1805284,False
+ROK,Industrials,2000-03-12,1024478,False
+ROL,Industrials,2018-10-01,84839,False
+ROP,Information Technology,2009-12-23,882835,False
+ROST,Consumer Discretionary,2009-12-21,745732,False
+RCL,Consumer Discretionary,2014-12-05,884887,False
+RTX,Industrials,1957-03-04,101829,True
+SPGI,Financials,1957-03-04,64040,False
+CRM,Information Technology,2008-09-15,1108524,True
+SNDK,Information Technology,2025-11-28,2023554,False
+SBAC,Real Estate,2017-09-01,1034054,False
+SLB,Energy,1957-03-04,87347,True
+STX,Information Technology,2012-07-02,1137789,False
+SRE,Utilities,2017-03-17,1032208,False
+NOW,Information Technology,2019-11-21,1373715,False
+SN,Consumer Discretionary,2026-12-02,1957132,False
+SHW,Materials,1964-06-30,89800,True
+SPG,Real Estate,2002-06-26,1063761,False
+SKYD,Communication Services,1994-09-30,2041610,False
+SWKS,Information Technology,2015-03-12,4127,False
+SJM,Consumer Staples,2008-11-06,91419,False
+SW,Materials,2024-07-08,2005951,False
+SNA,Industrials,1982-09-30,91440,False
+SOLV,Health Care,2024-04-01,1964738,False
+SO,Utilities,1957-03-04,92122,True
+LUV,Industrials,1994-07-01,92380,False
+SWK,Industrials,1982-09-30,93556,False
+SBUX,Consumer Discretionary,2000-06-07,829224,True
+STT,Financials,2003-03-14,93751,False
+STLD,Materials,2022-12-22,1022671,False
+STE,Health Care,2019-12-23,1757898,False
+SYK,Health Care,2000-12-12,310764,False
+SMCI,Information Technology,2024-03-18,1375365,False
+SYF,Financials,2015-11-18,1601712,False
+SNPS,Information Technology,2017-03-16,883241,False
+SYY,Consumer Staples,1986-12-31,96021,False
+TMUS,Communication Services,2019-07-15,1283699,False
+TROW,Financials,2019-07-29,1113169,False
+TTWO,Communication Services,2018-03-19,946581,False
+TPR,Consumer Discretionary,2004-09-01,1116132,False
+TRGP,Energy,2022-10-12,1389170,False
+TGT,Consumer Staples,1976-12-31,27419,False
+TEL,Information Technology,2011-10-17,1385157,False
+TDY,Information Technology,2020-06-22,1094285,False
+TER,Information Technology,2020-09-21,97210,False
+TSLA,Consumer Discretionary,2020-12-21,1318605,True
+TXN,Information Technology,2001-03-12,97476,True
+TPL,Energy,2024-11-26,1811074,False
+TXT,Industrials,1978-12-31,217346,False
+TMO,Health Care,2004-08-03,97745,True
+TJX,Consumer Discretionary,1985-09-30,109198,False
+TKO,Communication Services,2025-03-24,1973266,False
+TSCO,Consumer Discretionary,2014-01-24,916365,False
+TT,Industrials,2010-11-17,1466258,False
+TDG,Industrials,2016-06-03,1260221,False
+TRV,Financials,2002-08-21,86312,False
+TRMB,Information Technology,2021-01-21,864749,False
+TFC,Financials,1997-12-04,92230,False
+TWLO,Information Technology,2026-10-06,1447669,False
+TYL,Information Technology,2020-06-22,860731,False
+TSN,Consumer Staples,2005-08-10,100493,False
+USB,Financials,1999-11-01,36104,False
+UBER,Industrials,2023-12-18,1543151,False
+UDR,Real Estate,2016-03-07,74208,False
+ULTA,Consumer Discretionary,2016-04-18,1403568,False
+UNP,Industrials,1957-03-04,100885,False
+UAL,Industrials,2015-09-03,100517,False
+UPS,Industrials,2002-07-22,1090727,True
+URI,Industrials,2014-09-20,1067701,False
+UNH,Health Care,1994-07-01,731766,True
+UHS,Health Care,2014-09-20,352915,False
+VLO,Energy,2002-12-20,1035002,False
+VEEV,Health Care,2026-05-07,1393052,False
+VTR,Real Estate,2009-03-04,740260,False
+VLTO,Industrials,2023-10-02,1967680,False
+VRSN,Information Technology,2006-02-01,1014473,False
+VRSK,Industrials,2015-10-08,1442145,False
+VZ,Communication Services,1983-11-30,732712,False
+VRTX,Health Care,2013-09-23,875320,False
+VRT,Industrials,2026-03-23,1674101,False
+VTRS,Health Care,2004-04-23,1792044,False
+VICI,Real Estate,2022-06-08,1705696,False
+V,Financials,2009-12-21,1403161,False
+VST,Utilities,2024-05-08,1692819,False
+VMRK,Real Estate,2001-12-03,906107,False
+VMC,Materials,1999-06-30,1396009,False
+VYLR,Consumer Staples,2026-10-01,2128626,False
+WRB,Financials,2019-12-05,11544,False
+GWW,Industrials,1981-06-30,277135,False
+WAB,Industrials,2019-02-27,943452,False
+WMT,Consumer Staples,1982-08-31,104169,True
+DIS,Communication Services,1976-06-30,1744489,False
+WM,Industrials,1998-08-31,823768,False
+WAT,Health Care,2002-01-02,1000697,False
+WEC,Utilities,2008-10-31,783325,False
+WFC,Financials,1976-06-30,72971,True
+WELL,Real Estate,2009-01-30,766704,False
+WST,Health Care,2020-05-22,105770,False
+WDC,Information Technology,2009-07-01,106040,False
+WY,Real Estate,1979-10-01,106535,False
+WSM,Consumer Discretionary,2025-03-24,719955,False
+WMB,Energy,1975-03-31,107263,False
+WTW,Financials,2016-01-05,1140536,False
+WDAY,Information Technology,2024-12-23,1327811,False
+WYNN,Consumer Discretionary,2008-11-14,1174922,False
+XEL,Utilities,1957-03-04,72903,False
+XYL,Industrials,2011-11-01,1524472,False
+YUM,Consumer Discretionary,1997-10-06,1041061,False
+ZBRA,Information Technology,2019-12-23,877212,False
+ZBH,Health Care,2001-08-07,1136869,False
+ZTS,Health Care,2013-06-21,1555280,False

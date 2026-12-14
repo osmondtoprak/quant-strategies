@@ -1,0 +1,292 @@
+former,quote,entry,exit,entry_inferred,status
+FII,FHI,2013-01-01,2013-01-02,True,recovered
+BIG,BIG,2013-01-01,2013-02-15,True,missing quotes
+PCS,PCS,2013-01-01,2013-04-30,True,missing quotes
+CVH,CVH,2013-01-01,2013-05-08,True,missing quotes
+DF,DF,2013-01-01,2013-05-23,True,missing quotes
+HNZ,HNZ,2013-01-01,2013-06-06,True,missing quotes
+FHN,FHN,2013-01-01,2013-06-21,True,recovered
+APOL,APOL,2013-01-01,2013-07-01,True,missing quotes
+S,S,2013-01-01,2013-07-08,True,"ambiguous, successor or changed identity"
+BMC,BMC,2013-01-01,2013-09-10,True,missing quotes
+AMD,AMD,2013-01-01,2013-09-20,True,earlier spell
+SAI,LDOS,2013-01-01,2013-09-20,True,earlier spell
+DELL,DELL,2013-01-01,2013-10-29,True,"ambiguous, successor or changed identity"
+NYX,NYX,2013-01-01,2013-11-13,True,missing quotes
+JCP,JCP,2013-01-01,2013-12-02,True,missing quotes
+MOLX,MOLX,2013-01-01,2013-12-10,True,missing quotes
+ANF,ANF,2013-01-01,2013-12-23,True,recovered
+JDSU,VIAV,2013-01-01,2013-12-23,True,recovered
+TER,TER,2013-01-01,2013-12-23,True,earlier spell
+LIFE,LIFE,2013-01-01,2014-01-24,True,missing quotes
+WPX,WPX,2013-01-01,2014-03-21,True,missing quotes
+CLF,CLF,2013-01-01,2014-04-02,True,recovered
+BEAM,BEAM,2013-01-01,2014-05-01,True,"ambiguous, successor or changed identity"
+SLM,SLM,2013-01-01,2014-05-01,True,recovered
+LSI,LSI,2013-01-01,2014-05-08,True,missing quotes
+IGT,IGT,2013-01-01,2014-06-20,True,missing quotes
+FRX,FRX,2013-01-01,2014-07-01,True,missing quotes
+X,X,2013-01-01,2014-07-02,True,missing quotes
+RDC,RDC,2013-01-01,2014-08-18,True,missing quotes
+BTU,BTU,2013-01-01,2014-09-20,True,"ambiguous, successor or changed identity"
+GHC,GHC,2013-01-01,2014-09-20,True,recovered
+JBL,JBL,2013-01-01,2014-11-05,True,earlier spell
+BMS,BMS,2013-01-01,2014-12-05,True,missing quotes
+SWY,SWY,2013-01-01,2015-01-27,True,missing quotes
+COV,COV,2013-01-01,2015-01-27,True,missing quotes
+PETM,PETM,2013-01-01,2015-03-12,True,missing quotes
+CFN,CFN,2013-01-01,2015-03-18,True,missing quotes
+AGN,AGN,2013-01-01,2015-03-23,True,missing quotes
+DNR,DNR,2013-01-01,2015-03-23,True,missing quotes
+NBR,NBR,2013-01-01,2015-03-23,True,recovered
+AVP,AVP,2013-01-01,2015-03-23,True,missing quotes
+WIN,WIN,2013-01-01,2015-04-07,True,missing quotes
+LO,LO,2013-01-01,2015-06-11,True,missing quotes
+TEG,TEG,2013-01-01,2015-07-01,True,missing quotes
+QEP,QEP,2013-01-01,2015-07-01,True,missing quotes
+ATI,ATI,2013-01-01,2015-07-02,True,recovered
+KRFT,KRFT,2013-01-01,2015-07-06,True,missing quotes
+FDO,FDO,2013-01-01,2015-07-08,True,missing quotes
+NE,NE,2013-01-01,2015-07-20,True,"ambiguous, successor or changed identity"
+DTV,DTV,2013-01-01,2015-07-29,True,missing quotes
+PLL,PLL,2013-01-01,2015-08-28,True,missing quotes
+HSP,HSP,2013-01-01,2015-09-02,True,missing quotes
+JOY,JOY,2013-01-01,2015-10-07,True,missing quotes
+HCBK,HCBK,2013-01-01,2015-11-02,True,missing quotes
+GNW,GNW,2013-01-01,2015-11-18,True,recovered
+SIAL,SIAL,2013-01-01,2015-11-19,True,missing quotes
+CSC,CSC,2013-01-01,2015-12-01,True,missing quotes
+CMCSK,CMCSK,2015-09-18,2015-12-15,False,missing quotes
+ALTR,ALTR,2013-01-01,2015-12-29,True,missing quotes
+FOSL,FOSL,2013-01-01,2016-01-05,True,recovered
+ACE,ACE,2013-01-01,2016-01-19,True,missing quotes
+PCP,PCP,2013-01-01,2016-02-01,True,missing quotes
+BRCM,BRCM,2013-01-01,2016-02-01,True,missing quotes
+PCL,PCL,2013-01-01,2016-02-22,True,missing quotes
+CNX,CNX,2013-01-01,2016-03-04,True,recovered
+GMCR,GMCR,2014-03-21,2016-03-07,False,missing quotes
+POM,POM,2013-01-01,2016-03-30,True,missing quotes
+ESV,ESV,2013-01-01,2016-03-30,True,missing quotes
+CAM,CAM,2013-01-01,2016-04-04,True,missing quotes
+THC,THC,2013-01-01,2016-04-18,True,recovered
+GME,GME,2013-01-01,2016-04-25,True,recovered
+ADT,ADT,2013-01-01,2016-05-03,True,"ambiguous, successor or changed identity"
+SNDK,SNDK,2013-01-01,2016-05-13,True,"ambiguous, successor or changed identity"
+TWC,TWC,2013-01-01,2016-05-18,True,missing quotes
+ARG,ARG,2013-01-01,2016-05-23,True,missing quotes
+CCE,CCE,2013-01-01,2016-05-31,True,missing quotes
+BXLT,BXLT,2015-07-01,2016-06-03,False,missing quotes
+CVC,CVC,2013-01-01,2016-06-22,True,missing quotes
+GAS,GAS,2013-01-01,2016-07-01,True,missing quotes
+TE,TE,2013-01-01,2016-07-01,True,"ambiguous, successor or changed identity"
+CPGX,CPGX,2015-07-02,2016-07-05,False,missing quotes
+TYC,TYC,2013-01-01,2016-09-06,True,missing quotes
+EMC,EMC,2013-01-01,2016-09-08,True,"ambiguous, successor or changed identity"
+HOT,HOT,2013-01-01,2016-09-22,True,missing quotes
+DO,DO,2013-01-01,2016-09-30,True,missing quotes
+AA,AA,2013-01-01,2016-11-01,True,"ambiguous, successor or changed identity"
+OI,OI,2013-01-01,2016-12-02,True,recovered
+LM,LM,2013-01-01,2016-12-02,True,missing quotes
+STJ,STJ,2013-01-01,2017-01-05,True,missing quotes
+SE,SE,2013-01-01,2017-02-28,True,"ambiguous, successor or changed identity"
+PBI,PBI,2013-01-01,2017-03-01,True,recovered
+ENDP,ENDP,2015-01-27,2017-03-02,False,missing quotes
+LLTC,LLTC,2013-01-01,2017-03-13,True,missing quotes
+HAR,HAR,2013-01-01,2017-03-16,True,missing quotes
+URBN,URBN,2013-01-01,2017-03-20,True,recovered
+FTR,FTR,2013-01-01,2017-03-20,True,missing quotes
+FSLR,FSLR,2013-01-01,2017-03-20,True,earlier spell
+SWN,SWN,2013-01-01,2017-04-04,True,missing quotes
+DNB,DNB,2013-01-01,2017-04-05,True,missing quotes
+TGNA,TGNA,2013-01-01,2017-06-02,True,missing quotes
+YHOO,YHOO,2013-01-01,2017-06-19,True,missing quotes
+TDC,TDC,2013-01-01,2017-06-19,True,recovered
+R,R,2013-01-01,2017-06-19,True,recovered
+MJN,MJN,2013-01-01,2017-06-19,True,missing quotes
+BHI,BHI,2013-01-01,2017-07-07,True,missing quotes
+RIG,RIG,2013-10-29,2017-07-26,False,recovered
+BBBY,BBBY,2013-01-01,2017-07-26,True,missing quotes
+MUR,MUR,2013-01-01,2017-07-26,True,recovered
+MNK,MNK,2014-08-18,2017-07-26,False,missing quotes
+RAI,RAI,2013-01-01,2017-07-26,True,missing quotes
+AN,AN,2013-01-01,2017-08-08,True,recovered
+WFM,WFM,2013-01-01,2017-08-29,True,missing quotes
+DOW,DOW,2013-01-01,2017-09-01,True,"ambiguous, successor or changed identity"
+DD,DD,2013-01-01,2017-09-01,True,"ambiguous, successor or changed identity"
+SPLS,SPLS,2013-01-01,2017-09-18,True,missing quotes
+LVLT,LVLT,2014-11-05,2017-10-13,False,missing quotes
+Q,Q,2017-08-29,2017-11-15,False,"ambiguous, successor or changed identity"
+BCR,BCR,2013-01-01,2018-01-03,True,missing quotes
+SNI,SNI,2013-01-01,2018-03-07,True,missing quotes
+SIG,SIG,2015-07-29,2018-03-19,False,recovered
+PDCO,PDCO,2013-01-01,2018-03-19,True,missing quotes
+CHK,CHK,2013-01-01,2018-03-19,True,missing quotes
+CSRA,CSRA,2015-12-01,2018-04-04,False,missing quotes
+WYN,TNL,2013-01-01,2018-05-31,True,recovered
+NAVI,NAVI,2014-05-01,2018-06-05,False,recovered
+MON,MON,2013-01-01,2018-06-07,True,missing quotes
+RRC,RRC,2013-01-01,2018-06-18,True,recovered
+AYI,AYI,2016-05-03,2018-06-18,False,recovered
+TWX,TWX,2013-01-01,2018-06-20,True,missing quotes
+DPS,DPS,2013-01-01,2018-07-02,True,missing quotes
+GGP,GGP,2013-12-10,2018-08-28,False,missing quotes
+XL,XL,2013-01-01,2018-09-14,True,missing quotes
+ANDV,ANDV,2013-01-01,2018-10-01,True,missing quotes
+EVHC,EVHC,2016-12-02,2018-10-11,False,missing quotes
+CA,CA,2013-01-01,2018-11-06,True,missing quotes
+EQT,EQT,2013-01-01,2018-11-13,True,earlier spell
+COL,COL,2013-01-01,2018-12-03,True,missing quotes
+AET,AET,2013-01-01,2018-12-03,True,missing quotes
+SRCL,SRCL,2013-01-01,2018-12-03,True,missing quotes
+ESRX,ESRX,2013-01-01,2018-12-24,True,missing quotes
+SCG,SCG,2013-01-01,2019-01-02,True,missing quotes
+PCG,PCG,2013-01-01,2019-01-18,True,earlier spell
+NFX,NFX,2013-01-01,2019-02-15,True,missing quotes
+GT,GT,2013-01-01,2019-02-27,True,recovered
+TFCFA,TFCFA,2013-01-01,2019-03-20,True,missing quotes
+TFCF,TFCF,2013-01-01,2019-03-20,True,missing quotes
+BHF,BHF,2017-08-08,2019-04-02,False,recovered
+DWDP,DWDP,2017-09-01,2019-06-03,False,"ambiguous, successor or changed identity"
+FLR,FLR,2013-01-01,2019-06-03,True,recovered
+MAT,MAT,2013-01-01,2019-06-07,True,recovered
+BMS,BMS,2019-06-07,2019-06-11,False,missing quotes
+LLL,LLL,2013-01-01,2019-07-01,True,missing quotes
+RHT,RHT,2013-01-01,2019-07-15,True,missing quotes
+APC,APC,2013-01-01,2019-08-09,True,missing quotes
+FL,FL,2016-04-04,2019-08-09,False,missing quotes
+TSS,TSS,2013-01-01,2019-09-23,True,missing quotes
+JEF,JEF,2013-01-01,2019-09-26,True,recovered
+NKTR,NKTR,2018-03-19,2019-10-03,False,recovered
+CELG,CELG,2013-01-01,2019-11-21,True,missing quotes
+VIAB,VIAB,2013-01-01,2019-12-05,True,missing quotes
+STI,STI,2013-01-01,2019-12-09,True,"ambiguous, successor or changed identity"
+AMG,AMG,2014-07-01,2019-12-23,False,recovered
+TRIP,TRIP,2013-01-01,2019-12-23,True,recovered
+MAC,MAC,2013-05-08,2019-12-23,False,recovered
+WCG,WCG,2018-09-14,2020-01-28,False,missing quotes
+XEC,XEC,2014-06-20,2020-03-03,False,missing quotes
+ARNC,ARNC,2016-11-01,2020-04-01,False,"ambiguous, successor or changed identity"
+M,M,2013-01-01,2020-04-06,True,recovered
+RTN,RTN,2013-01-01,2020-04-06,True,missing quotes
+CPRI,CPRI,2013-11-13,2020-05-12,False,recovered
+AGN,AGN,2013-01-01,2020-05-12,True,missing quotes
+HP,HP,2013-01-01,2020-05-22,True,recovered
+ADS,BFH,2013-12-23,2020-06-22,False,recovered
+HOG,HOG,2013-01-01,2020-06-22,True,recovered
+JWN,JWN,2013-01-01,2020-06-22,True,missing quotes
+HRB,HRB,2013-01-01,2020-09-21,True,recovered
+COTY,COTY,2016-09-30,2020-09-21,False,recovered
+KSS,KSS,2013-01-01,2020-09-21,True,recovered
+ETFC,ETFC,2013-01-01,2020-10-07,True,missing quotes
+NBL,NBL,2013-01-01,2020-10-12,True,missing quotes
+AIV,AIV,2013-01-01,2020-12-21,True,recovered
+TIF,TIF,2013-01-01,2021-01-07,True,missing quotes
+CXO,CXO,2016-02-22,2021-01-21,False,missing quotes
+FTI,FTI,2013-01-01,2021-02-12,True,recovered
+FLS,FLS,2013-01-01,2021-03-22,True,recovered
+SLG,SLG,2015-03-23,2021-03-22,False,recovered
+XRX,XRX,2013-01-01,2021-03-22,True,recovered
+VNT,VNT,2020-10-09,2021-03-22,False,recovered
+VAR,VAR,2013-01-01,2021-04-20,True,missing quotes
+FLIR,FLIR,2013-01-01,2021-05-14,True,missing quotes
+HFC,DINO,2018-06-18,2021-06-04,False,recovered
+ALXN,ALXN,2013-01-01,2021-07-21,True,missing quotes
+MXIM,MXIM,2018-12-03,2021-08-30,False,missing quotes
+PRGO,PRGO,2013-01-01,2021-09-20,True,recovered
+UNM,UNM,2013-01-01,2021-09-20,True,recovered
+NOV,NOV,2013-01-01,2021-09-20,True,recovered
+KSU,KSU,2013-05-23,2021-12-14,False,missing quotes
+LEG,LEG,2013-01-01,2021-12-20,True,missing quotes
+HBI,HBI,2015-03-23,2021-12-20,False,missing quotes
+WU,WU,2013-01-01,2021-12-20,True,recovered
+WLTW,WLTW,2016-01-05,2022-01-10,False,"ambiguous, successor or changed identity"
+GPS,GAP,2013-01-01,2022-02-03,True,recovered
+XLNX,XLNX,2013-01-01,2022-02-15,True,missing quotes
+INFO,INFO,2017-06-02,2022-03-02,False,"ambiguous, successor or changed identity"
+PBCT,PBCT,2013-01-01,2022-04-04,True,missing quotes
+DISCA,DISCA,2013-01-01,2022-04-11,True,missing quotes
+DISCK,DISCK,2014-08-06,2022-04-11,False,missing quotes
+CERN,CERN,2013-01-01,2022-06-08,True,missing quotes
+UA,UA,2016-04-08,2022-06-21,False,recovered
+UAA,UAA,2014-05-01,2022-06-21,False,recovered
+IPGP,IPGP,2018-03-07,2022-06-21,False,recovered
+PVH,PVH,2013-02-15,2022-09-19,False,recovered
+PENN,PENN,2021-03-22,2022-09-19,False,recovered
+CTXS,CTXS,2013-01-01,2022-10-03,True,missing quotes
+DRE,DRE,2017-07-26,2022-10-03,False,missing quotes
+NLSN,NLSN,2013-07-08,2022-10-12,False,missing quotes
+TWTR,TWTR,2018-06-07,2022-11-01,False,missing quotes
+FBHS,FBIN,2016-06-22,2022-12-19,False,recovered
+MBC,MBC,2022-12-15,2022-12-19,False,recovered
+ABMD,ABMD,2018-05-31,2022-12-22,False,missing quotes
+VNO,VNO,2013-01-01,2023-01-05,True,recovered
+SBNY,SBNY,2021-12-20,2023-03-15,False,no overlap with membership
+SIVB,SIVBQ,2018-03-19,2023-03-15,False,missing quotes
+LUMN,LUMN,2013-01-01,2023-03-20,True,recovered
+FRC,FRCB,2019-01-02,2023-05-04,False,recovered
+DISH,DISH,2017-03-13,2023-06-20,False,missing quotes
+AAP,AAP,2015-07-08,2023-08-25,False,recovered
+LNC,LNC,2013-01-01,2023-09-18,True,recovered
+NWL,NWL,2013-01-01,2023-09-18,True,recovered
+DXC,DXC,2017-04-04,2023-10-03,False,recovered
+OGN,OGN,2021-06-03,2023-10-18,False,missing quotes
+ATVI,ATVI,2015-08-28,2023-10-18,False,missing quotes
+SEE,SEE,2013-01-01,2023-12-18,True,missing quotes
+ALK,ALK,2016-05-13,2023-12-18,False,recovered
+SEDG,SEDG,2021-12-20,2023-12-18,False,recovered
+WHR,WHR,2013-01-01,2024-03-18,True,recovered
+ZION,ZION,2013-01-01,2024-03-18,True,recovered
+XRAY,XRAY,2013-01-01,2024-04-03,True,recovered
+VFC,VFC,2013-01-01,2024-04-03,True,recovered
+PXD,PXD,2013-01-01,2024-05-08,True,missing quotes
+RHI,RHI,2013-01-01,2024-06-24,True,recovered
+CMA,CMA,2013-01-01,2024-06-24,True,missing quotes
+ILMN,ILMN,2015-11-19,2024-06-24,False,earlier spell
+AAL,AAL,2015-03-23,2024-09-23,False,recovered
+ETSY,ETSY,2020-09-21,2024-09-23,False,recovered
+BIO,BIO,2020-06-22,2024-09-23,False,recovered
+BBWI,BBWI,2013-01-01,2024-10-01,True,recovered
+MRO,MRO,2013-01-01,2024-11-26,True,missing quotes
+QRVO,QRVO,2015-06-11,2024-12-23,False,missing quotes
+AMTM,AMTM,2024-09-30,2024-12-23,False,recovered
+CTLT,CTLT,2020-09-21,2024-12-23,False,missing quotes
+BWA,BWA,2013-01-01,2025-03-24,True,recovered
+TFX,TFX,2019-01-18,2025-03-24,False,recovered
+CE,CE,2018-12-24,2025-03-24,False,recovered
+FMC,FMC,2013-01-01,2025-03-24,True,recovered
+DFS,DFS,2013-01-01,2025-05-19,True,missing quotes
+JNPR,JNPR,2013-01-01,2025-07-09,True,missing quotes
+ANSS,ANSS,2017-06-19,2025-07-18,False,missing quotes
+HES,HES,2013-01-01,2025-07-23,True,missing quotes
+WBA,WBA,2013-01-01,2025-08-28,True,missing quotes
+ENPH,ENPH,2021-01-07,2025-09-22,False,recovered
+CZR,CZR,2021-03-22,2025-09-22,False,recovered
+MKTX,MKTX,2019-07-01,2025-09-22,False,recovered
+KMX,KMX,2013-01-01,2025-10-31,True,recovered
+EMN,EMN,2013-01-01,2025-11-04,True,recovered
+IPG,IPG,2013-01-01,2025-11-28,True,missing quotes
+K,K,2013-01-01,2025-12-11,True,missing quotes
+LKQ,LKQ,2016-05-23,2025-12-22,False,recovered
+SOLS,SOLS,2025-10-30,2025-12-22,False,missing quotes
+MHK,MHK,2013-12-23,2025-12-22,False,recovered
+DAY,DAY,2021-09-20,2026-02-09,False,missing quotes
+MTCH,MTCH,2021-09-20,2026-03-23,False,recovered
+MOH,MOH,2022-03-02,2026-03-23,False,recovered
+LW,LW,2018-12-03,2026-03-23,False,recovered
+PAYC,PAYC,2020-01-28,2026-03-23,False,recovered
+HOLX,HOLX,2016-03-30,2026-04-09,False,missing quotes
+CTRA,CTRA,2013-01-01,2026-05-07,True,missing quotes
+EPAM,EPAM,2021-12-14,2026-06-02,False,recovered
+POOL,POOL,2020-10-07,2026-06-22,False,recovered
+CPB,CPB,2013-01-01,2026-06-22,True,recovered
+CAG,CAG,2013-01-01,2026-06-30,True,recovered
+EA,EA,2013-01-01,2026-08-05,True,missing quotes
+AVB,AVB,2013-01-01,2026-08-18,True,missing quotes
+TAP,TAP,2013-01-01,2026-09-21,True,recovered
+TTD,TTD,2025-07-18,2026-09-21,False,outside development
+BLDR,BLDR,2023-12-18,2026-09-21,False,recovered
+WBD,WBD,2022-04-11,2026-10-06,False,missing quotes
+CTVA,CTVA,2019-06-03,2026-10-06,False,recovered
+KVUE,KVUE,2023-08-25,2026-10-30,False,missing quotes
+AES,AES,2013-01-01,2026-12-02,True,missing quotes
+TECH,TECH,2021-08-30,2026-12-04,False,missing quotes
