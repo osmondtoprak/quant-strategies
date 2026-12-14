@@ -1,6 +1,6 @@
 - [x] Read AGENTS.md, research/AGENTS.md and research/RESEARCH.md and copy the skill and strategy
-- [ ] Check the source, input coverage and original estimator
-- [ ] Freeze the tests, cost assumptions, stress months and gate
+- [x] Check the source, input coverage and original estimator
+- [x] Freeze the tests, cost assumptions, stress months and gate
 - [ ] Calculate ETF and PCA residuals and daily after-cost books
 - [ ] Reconcile hedge trades, attacks and crisis windows
 - [ ] Prepare the verdict, evidence and journal for review
