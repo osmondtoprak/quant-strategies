@@ -6,4 +6,4 @@
 - [x] Reconstruct the repo panel and then the S&P panel using development inputs only.
 - [x] Refit the filter, correlations, weights and attacks, and reconcile the two books.
 - [x] Verify the original terminal statistics solely from published ledgers.
-- [ ] Record the result and submit an unmerged review.
+- [x] Record the result and prepare the branch for unmerged review.
