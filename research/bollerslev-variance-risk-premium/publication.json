@@ -1,0 +1,13 @@
+{
+  "pdf_sha256": "5cffb9673d343cf720551e3906e0df137a67bf33f8db40633898ac132dc27298",
+  "paper_url": "https://public.econ.duke.edu/~get/wpapers/btz.pdf",
+  "doi": "10.1093/rfs/hhp008",
+  "daily_variant_t": 2.34,
+  "daily_variant_r2_pct": 4.45,
+  "table1": {
+    "excess": 6.44,
+    "premium": 18.3,
+    "iv": 33.23,
+    "rv": 14.93
+  }
+}

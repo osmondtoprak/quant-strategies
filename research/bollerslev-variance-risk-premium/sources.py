@@ -18,7 +18,7 @@ def digest(path):return sha256(path.read_bytes()).hexdigest()
 def validate(s,lo,hi,name):
     assert len(s) and s.index.min()>=lo and s.index.max()<hi, name
     assert not s.index.tz and s.index.is_unique and s.index.is_monotonic_increasing
-    assert (s.index.dayofweek < 5).all()
+    assert (s.index.day_of_week < 5).all()
     assert np.isfinite(s).all() and (s.gt(0).all() or name=='DTB3')
     return s.rename(name)
 
@@ -37,13 +37,13 @@ def get_input(folder,name,lo,hi):
         else:
             symbol='^'+name if name!='SPY' else name
             data=yf.Ticker(symbol).history(start=str(lo.date()),end=str(hi.date()),auto_adjust=False,
-                                           actions=False,raise_errors=True)
+                                           actions=False)
             data.index=data.index.tz_localize(None)
             s=data['Adj Close' if name=='SPY' else 'Close']
         s=validate(s,lo,hi,name)
         s.index.name='date'
         s.to_csv(path)
-    s=pd.read_csv(path,index_col=0,parse_dates=True,float_precision='round_trip')[name]
+    s=pd.read_csv(path,index_col=0,parse_dates=True)[name]
     return validate(s,lo,hi,name)
 
 def acquire(stage):
@@ -69,15 +69,13 @@ def load(stage):
     for row in pd.read_csv(D/(stage+'_inputs.csv')).itertuples():
         p=L/stage/(row.name+'.csv')
         assert digest(p)==row.sha256
-        s=pd.read_csv(p,index_col=0,parse_dates=True,float_precision='round_trip')[row.name]
+        s=pd.read_csv(p,index_col=0,parse_dates=True)[row.name]
         assert len(s)==row.n and pd.Timestamp(row.exclusive_end)<=CUT
         result[row.name]=validate(s,pd.Timestamp(row.start),pd.Timestamp(row.exclusive_end),row.name)
     return result
 
 def cash_log(index,bills):
     # Use only quotes dated before the session at which accrual starts.
-    prev=index.to_series().shift()
-    age=prev.diff().dt.days
     lookup=pd.DataFrame({'stamp':bills.index,'rate':bills.to_numpy()},index=bills.index)
     aligned=lookup.reindex(index,method='ffill').shift(1)
     assert ((index.to_series()-aligned.stamp).dt.days.dropna()<=7).all()

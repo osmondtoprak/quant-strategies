@@ -2,7 +2,7 @@
 
 - [x] Read the repo and research instructions and source skill.
 - [x] Copy the strategy, verify the publication and specify the paper-sample test.
-- [ ] Reproduce the original-period regressions with the daily variance alternative.
+- [x] Reproduce the original-period regressions with the daily variance alternative.
 - [ ] Check SPY and volatility-curve coverage and preregister walk-forward tests.
 - [ ] Fit each month using only completed labels and compare curve forecasts.
 - [ ] Stress horizons, windows, costs, neighboring settings and crisis years.
