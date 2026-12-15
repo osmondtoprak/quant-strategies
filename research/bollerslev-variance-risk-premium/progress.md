@@ -7,5 +7,5 @@
 - [x] Fit each month using only completed labels and compare curve forecasts.
 - [x] Stress horizons, windows, costs, neighboring settings and crisis years.
 - [x] Independently verify timing, data boundaries, regressions and portfolio accounting.
-- [ ] Apply the holdout gate and record the verdict.
+- [x] Apply the holdout gate and record the verdict.
 - [ ] Append the journal entry, commit and submit the unmerged review.
