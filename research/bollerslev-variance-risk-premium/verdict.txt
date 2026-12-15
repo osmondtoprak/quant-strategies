@@ -1,0 +1,1 @@
+BOLLERSLEV-VRP | DIES | SHARPE ALL / LOCKED N/A / N/A (pre-lock 0.67) | MAX DD -42.47% (pre-lock) | T-STAT 3.10 (pre-lock) | losses in 2008, 2018 and 2020 | NEXT TEST exposure-matched SPY

@@ -1,0 +1,9 @@
+{
+  "primary": false,
+  "extension": false,
+  "allow_holdout": false,
+  "holdout_opened": false,
+  "first_locked": "2024-12-15",
+  "last_dev": "2024-12-13",
+  "plan_sha256": "981dec6270bb7fc7867f83d59869eb25cb2b8df33574c5be9d134b551c67f330"
+}
