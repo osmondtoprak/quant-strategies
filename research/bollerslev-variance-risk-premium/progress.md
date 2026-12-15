@@ -6,6 +6,6 @@
 - [x] Check SPY and volatility-curve coverage and preregister walk-forward tests.
 - [x] Fit each month using only completed labels and compare curve forecasts.
 - [x] Stress horizons, windows, costs, neighboring settings and crisis years.
-- [ ] Independently verify timing, data boundaries, regressions and portfolio accounting.
+- [x] Independently verify timing, data boundaries, regressions and portfolio accounting.
 - [ ] Apply the holdout gate and record the verdict.
 - [ ] Append the journal entry, commit and submit the unmerged review.

@@ -1,0 +1,12 @@
+{
+  "paper_horizons": 8,
+  "monthly_fits": 4200,
+  "max_forecast_error": 6.551204023708124e-12,
+  "forecast_tests": 18,
+  "accounts": 68,
+  "account_days": 199576,
+  "crisis_records": 204,
+  "gate_checks": 89,
+  "gate_failures": 48,
+  "holdout": "closed"
+}
