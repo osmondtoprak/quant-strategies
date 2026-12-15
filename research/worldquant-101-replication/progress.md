@@ -2,7 +2,7 @@
 
 - [x] Read both AGENTS files, RESEARCH.md, skill, protocol and lock record.
 - [x] Preserve the source copy and verify the current directory.
-- [ ] Check Appendix A and independently implement ten drawn formulas.
+- [x] Check Appendix A and independently implement ten drawn formulas.
 - [ ] Reconstruct the repo panel and then the S&P panel using development inputs only.
 - [ ] Refit the filter, correlations, weights and attacks, and reconcile the two books.
 - [ ] Verify the original terminal statistics solely from published ledgers.
