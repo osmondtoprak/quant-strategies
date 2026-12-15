@@ -1,0 +1,7 @@
+universe,source,series,with_floor,without_floor,changed_ids
+repo65,direct,58,1,1,0
+repo65,OHLC4,43,1,1,0
+repo65,HLC3,43,2,2,0
+sp500,direct,58,4,4,0
+sp500,OHLC4,43,2,2,0
+sp500,HLC3,43,3,3,0

@@ -74,3 +74,13 @@ Branch research/avellaneda-lee-stat-arb-2026-12-13. Read the desk and research i
 All 24 main tests lost money. With costs doubled, the two baseline Sharpe ratios were -2.511 and -2.236. The [checks](../research/avellaneda-lee-stat-arb/replication/gate.csv) kept the [holdout sealed](../research/avellaneda-lee-stat-arb/replication/holdout.json). Drawdown and t in the verdict use the pre-lock PCA portfolio.
 
 AVELLANEDA-LEE | DIES | SHARPE ALL / LOCKED N/A / N/A (PCA pre-lock -0.85) | MAX DD -39.05% | T-STAT -3.90 | all 24 lost after costs | NEXT TEST hedge rebalance bands
+
+## 2026-12-14 · Run 4 · WorldQuant 101 replication
+
+Read the research and root instructions and the WorldQuant skill. The [plan](../research/worldquant-101-replication/plan.md) follows the [frozen study](../research/worldquant-101-alphas/protocol.md) in PR #5. Rebuilt the 65 repo stocks before the current S&P directory on branch `research/worldquant-101-alphas-2026-12-14` using the original pre-lock yfinance inputs. [Source and roster](../research/worldquant-101-replication/inputs.json) · [Parser checks](../research/worldquant-101-replication/translations.csv) · [Daily panels](../research/worldquant-101-alphas/README.md#data-for-review) · [Reconstructed file digests](../research/worldquant-101-replication/reconciliation.csv).
+
+The ten independently translated IDs yielded 365,105 paired comparisons with matching ranks and missing masks. The [annual screens](../research/worldquant-101-replication/all_signals.csv) reproduced the [survivors](../research/worldquant-101-replication/survivors.csv) after [correlation pruning](../research/worldquant-101-replication/direct_pairs.csv). The matched-date S&P rank IC fell from 0.01869 over the next day to 0.00811 over the first full day following next-close entry. [Timing](../research/worldquant-101-replication/timing.csv) · [Attacks, including the separate OHLC4 and typical-price books](../research/worldquant-101-replication/attacks.csv) · [Execution checks](../research/worldquant-101-replication/validation.csv).
+
+The [first and only frozen evaluation](../research/worldquant-101-alphas/evaluation.json) was already complete. Checked its saved [return ledgers](../research/worldquant-101-replication/ledger_check.csv) without reloading raw locked prices. Locked net returns were -43.47% for the S&P and -62.30% for the repo. Both failed all [four requirements](../research/worldquant-101-replication/gates.csv). The [report](../research/worldquant-101-replication/README.md) details survivor bias, missing histories and VWAP limitations. No orders or paper-system changes.
+
+WORLDQUANT-101 | DIES | SHARPE ALL / LOCKED -3.96 / -2.41 | MAX DD -98.74% | T-STAT -17.97 | turnover and locked losses | NEXT TEST weekly rebalancing
