@@ -8,4 +8,4 @@
 - [x] Stress horizons, windows, costs, neighboring settings and crisis years.
 - [x] Independently verify timing, data boundaries, regressions and portfolio accounting.
 - [x] Apply the holdout gate and record the verdict.
-- [ ] Append the journal entry, commit and submit the unmerged review.
+- [x] Append the journal entry, commit and submit [PR #9](https://github.com/osmondtoprak/quant-strategies/pull/9) for review. Left unmerged.
